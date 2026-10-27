@@ -1,0 +1,7 @@
+{%- comment -%}Card for a free tool or template (entries from _data/tools.yml / templates.yml). Usage: {% include tool-card.html t=t %}{%- endcomment -%}
+<a class="tool" href="{{ include.t.url | relative_url }}">
+  <span class="tool-ic"><svg viewBox="0 0 24 24" aria-hidden="true">{{ include.t.icon }}</svg></span>
+  <h3>{{ include.t.title }}</h3>
+  <p>{{ include.t.desc }}</p>
+  <span class="tool-go">{{ include.t.go }} →</span>
+</a>

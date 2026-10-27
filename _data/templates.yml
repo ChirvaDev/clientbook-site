@@ -1,8 +1,32 @@
 # Free templates — one place for the Guides hub, footer and "Related" blocks.
 # Add a new template page here and it shows up everywhere. icon = inner SVG (24×24, stroke).
+- title: "Printable appointment book"
+  short: "Appointment book"
+  url: /appointment-book-template
+  desc: "Free undated appointment book — a daily page with 30-minute slots and a weekly page. Letter and A4."
+  go: "Download PDF"
+  icon: '<path d="M6 3.5h11.5a1.5 1.5 0 0 1 1.5 1.5v14a1.5 1.5 0 0 1-1.5 1.5H6a1.5 1.5 0 0 1-1.5-1.5V5A1.5 1.5 0 0 1 6 3.5z"/><path d="M8 3.5v17M11 8h5M11 11.5h5M11 15h3"/>'
 - title: "Client record card template"
   short: "Client record card"
   url: /client-record-card-template
   desc: "Free printable client card for hair, nails, lashes and beauty — details, consultation and visit log."
   go: "Download PDF"
   icon: '<rect x="3.5" y="5" width="17" height="14" rx="2.5"/><circle cx="9" cy="11" r="2"/><path d="M6.5 15.5c.6-1.3 1.5-2 2.5-2s1.9.7 2.5 2M14 10h3.5M14 13.5h3.5"/>'
+- title: "Nail consultation form"
+  short: "Nail consultation form"
+  url: /nail-consultation-form
+  desc: "Free printable form for nail techs — health check, allergies, nail history, preferences, consent and treatment record."
+  go: "Download PDF"
+  icon: '<rect x="5" y="4.5" width="14" height="16.5" rx="2.5"/><path d="M9.5 4.5V3h5v1.5M8.5 10h.01M11.5 10h4M8.5 14h.01M11.5 14h4M8.5 18h4"/>'
+- title: "Massage intake form"
+  short: "Massage intake form"
+  url: /massage-intake-form
+  desc: "Free printable intake form for massage therapists — health history, goals, pressure, consent and SOAP session notes."
+  go: "Download PDF"
+  icon: '<path d="M12 21c-4.5-2.3-7-5.6-7-9.5V6.5L12 3.5l7 3v5c0 3.9-2.5 7.2-7 9.5z"/><path d="M9 12.5c1 .9 2 1.4 3 1.4s2-.5 3-1.4"/>'
+- title: "Facial consultation form"
+  short: "Facial consultation form"
+  url: /facial-consultation-form
+  desc: "Free printable form for estheticians — skin and health check, skincare routine, skin analysis, consent and treatment record."
+  go: "Download PDF"
+  icon: '<circle cx="12" cy="12" r="8.5"/><path d="M9 10h.01M15 10h.01M9 14.5c.8.8 1.9 1.2 3 1.2s2.2-.4 3-1.2"/>'

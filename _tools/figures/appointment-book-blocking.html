@@ -1,0 +1,27 @@
+<meta charset="utf-8"><meta name="out" content="assets/blog/appointment-book-template/blocking"><link rel="stylesheet" href="cb.css">
+<style>
+.grid { position: relative; border-top: 2px solid var(--line); }
+.r { display: grid; grid-template-columns: 70px 1fr; height: 44px; border-bottom: 1px solid var(--line); }
+.r.h { border-bottom: 1px dashed #ecebe6; }
+.r span { font-size: 16px; font-weight: 700; padding-top: 8px; color: #141414; }
+.r.h span { font-weight: 400; color: var(--muted); }
+.bk { position: absolute; left: 82px; right: 0; border-radius: 12px; padding: 10px 16px; display: flex; justify-content: space-between; align-items: flex-start; }
+.bk b { display: block; font-size: 19px; letter-spacing: -0.01em; }
+.bk small { display: block; font-size: 16px; color: var(--muted); margin-top: 2px; }
+.bk em { font-style: normal; font-size: 18px; font-weight: 700; }
+.a { background: var(--soft); border-left: 5px solid var(--accent); }
+.b { background: #e9f7ef; border-left: 5px solid var(--green); }
+.l { background: repeating-linear-gradient(-45deg, #f4f4f6, #f4f4f6 8px, #ebebef 8px, #ebebef 16px); color: var(--muted); font-size: 17px; font-weight: 600; align-items: center; justify-content: center; }
+.paid { color: var(--green); }
+</style>
+<div class="f" id="f">
+  <div class="grid">
+    <div class="r"><span>10 am</span></div><div class="r h"><span>:30</span></div>
+    <div class="r"><span>11 am</span></div><div class="r h"><span>:30</span></div>
+    <div class="r"><span>12 pm</span></div><div class="r h"><span>:30</span></div>
+    <div class="r"><span>1 pm</span></div><div class="r h"><span>:30</span></div>
+    <div class="bk a" style="top:6px;height:208px"><div><b>Emma Wilson</b><small>Balayage · 2.5 h</small></div><em class="paid">$240 ✓</em></div>
+    <div class="bk l" style="top:226px;height:32px">Lunch</div>
+    <div class="bk b" style="top:270px;height:76px"><div><b>Mia Johnson</b><small>Cut &amp; style · 1 h</small></div><em>$100</em></div>
+  </div>
+</div>

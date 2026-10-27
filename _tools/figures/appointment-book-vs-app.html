@@ -1,0 +1,22 @@
+<meta charset="utf-8"><meta name="out" content="assets/blog/appointment-book-template/paper-vs-app"><link rel="stylesheet" href="cb.css">
+<style>
+.g { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.c { border-radius: 22px; padding: 24px 22px; }
+.p { background: #f6f7fb; } .a { background: var(--soft); }
+.c h3 { font-size: 22px; letter-spacing: -0.01em; margin-bottom: 16px; display: flex; gap: 10px; align-items: center; }
+.c h3 i { font-style: normal; font-size: 28px; }
+ul { list-style: none; display: grid; gap: 12px; }
+li { display: grid; grid-template-columns: 26px 1fr; gap: 8px; font-size: 18px; line-height: 1.3; }
+li::before { font-weight: 800; }
+.y::before { content: "✓"; color: var(--green); } .x::before { content: "✕"; color: #b5b8c4; }
+</style>
+<div class="f" id="f"><div class="g">
+  <div class="c p"><h3><i>📒</i>Paper book</h3><ul>
+    <li class="y">Free, no sign-up</li><li class="y">Quick to scribble in</li><li class="y">No battery needed</li>
+    <li class="x">Not with you when a client texts</li><li class="x">Can't search past visits</li><li class="x">Lose it, lose your clients</li>
+  </ul></div>
+  <div class="c a"><h3><i>📱</i>App on your phone</h3><ul>
+    <li class="y">Always in your pocket</li><li class="y">Every client's history in one tap</li><li class="y">Reminder texts ready to send</li>
+    <li class="y">Backup and CSV export</li><li class="x">Needs your phone charged</li>
+  </ul></div>
+</div></div>

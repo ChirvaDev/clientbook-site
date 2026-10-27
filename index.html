@@ -21,7 +21,7 @@ search_keywords: "home app iphone appointment book client list features download
         </div>
       </div>
       <div class="hero-visual">
-        {% include phone.html label="Hero: Today / Appointments" tone="blue" %}
+        {% include phone.html framed="hero" alt="Client Book Appointments screen: a day of bookings with times, services, totals and status" loading="eager" %}
       </div>
     </div>
   </section>
@@ -56,11 +56,11 @@ search_keywords: "home app iphone appointment book client list features download
     <div class="wrap">
       <div class="feature-row">
         <div class="feature-copy">
-          <p class="eyebrow">📅 Appointments</p>
-          <h2>Your whole day at a glance.</h2>
-          <p>Day, list and month views show exactly who's coming and when. Add a booking in a few taps — Client Book warns you about double bookings.</p>
+          <p class="eyebrow">💰 Income & expenses</p>
+          <h2>Know what you really make.</h2>
+          <p>Revenue from appointments, your costs and your profit — with a monthly goal to keep you motivated. In your own currency.</p>
         </div>
-        <div class="feature-visual">{% include phone.html label="Feature: Calendar / Day view" tone="peach" %}</div>
+        <div class="feature-visual">{% include phone.html framed="income" alt="Client Book Overview: monthly profit goal, revenue, expenses, profit, appointments and clients" %}</div>
       </div>
 
       <div class="feature-row reverse">
@@ -69,36 +69,41 @@ search_keywords: "home app iphone appointment book client list features download
           <h2>Remember every client's details.</h2>
           <p>Contacts, notes, tags, visit history and a photo gallery with captions — perfect for color formulas, nail designs or reference shots.</p>
         </div>
-        <div class="feature-visual">{% include phone.html label="Feature: Client card" tone="lilac" %}</div>
+        <div class="feature-visual">{% include phone.html framed="client" alt="Client card in Client Book: photo, tags, total revenue, next appointment and contact details" %}</div>
       </div>
 
       <div class="feature-row">
         <div class="feature-copy">
-          <p class="eyebrow">💰 Income & expenses</p>
-          <h2>Know what you really make.</h2>
-          <p>Revenue from appointments, your costs and your profit — with a monthly goal to keep you motivated. In your own currency.</p>
+          <p class="eyebrow">📅 Appointments</p>
+          <h2>Your whole day at a glance.</h2>
+          <p>Day, list and month views show exactly who's coming and when. Add a booking in a few taps — Client Book warns you about double bookings.</p>
         </div>
-        <div class="feature-visual">{% include phone.html label="Feature: Overview / Income" tone="green" %}</div>
+        <div class="feature-visual">{% include phone.html framed="new-appointment" alt="New appointment screen in Client Book: client, service, date and time, reminder message" %}</div>
       </div>
     </div>
   </section>
 
-  <!-- SMALL FEATURES GRID -->
-  <section class="section">
+  <!-- FREE TOOLS & TEMPLATES -->
+  <section class="section" id="free">
     <div class="wrap">
       <div class="section-head">
-        <h2>Simple, but powerful 💪</h2>
-        <p>Everything a one-person business needs. Nothing it doesn't.</p>
+        <h2>Free templates &amp; tools 🎁</h2>
+        <p>Printable appointment book, client forms and a price calculator. No sign-up, no email.</p>
       </div>
-      <div class="grid">
-        <div class="tile"><div class="ic">🎂</div><h3>Birthday reminders</h3><p>Never miss a client's birthday.</p></div>
-        <div class="tile"><div class="ic">🏷️</div><h3>Client tags</h3><p>Group VIPs, regulars or new clients.</p></div>
-        <div class="tile"><div class="ic">💬</div><h3>Group messages</h3><p>Text many clients at once.</p></div>
-        <div class="tile"><div class="ic">📇</div><h3>Import from Contacts</h3><p>Add clients from your address book.</p></div>
-        <div class="tile"><div class="ic">📄</div><h3>CSV import & export</h3><p>Move your list in or out anytime.</p></div>
-        <div class="tile"><div class="ic">💾</div><h3>Full backup</h3><p>One file to restore everything.</p></div>
-        <div class="tile"><div class="ic">✨</div><h3>Ready-made services</h3><p>Starter services for your profession.</p></div>
-        <div class="tile"><div class="ic">🌍</div><h3>Your currency</h3><p>Any currency and time zone.</p></div>
+      <div class="tool-grid">
+        {%- comment -%}4 templates + tools + "all" card = a full 3×2 grid{%- endcomment -%}
+        {%- for t in site.data.templates limit: 4 %}
+        {% include tool-card.html t=t %}
+        {%- endfor %}
+        {%- for t in site.data.tools %}
+        {% include tool-card.html t=t %}
+        {%- endfor %}
+        <a class="tool tool-all" href="{{ '/guides/' | relative_url }}">
+          <span class="tool-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6.5h16M4 12h16M4 17.5h10"/></svg></span>
+          <h3>All guides &amp; templates</h3>
+          <p>Birthday messages, price increase templates and more practical help for solo pros.</p>
+          <span class="tool-go">See all →</span>
+        </a>
       </div>
     </div>
   </section>
@@ -120,14 +125,13 @@ search_keywords: "home app iphone appointment book client list features download
   <!-- PRIVACY / TRUST -->
   <section class="section">
     <div class="wrap">
-      <div class="trust">
+      <div class="trust solo">
         <div class="trust-copy">
           <p class="eyebrow">🔒 Private by design</p>
           <h2>Your data always leaves with you.</h2>
           <p>No account, no cloud lock-in. Your client list lives on your iPhone, and you can export a full backup or a CSV whenever you want. Nobody can hold your clients hostage.</p>
           <a class="link-arrow" href="{{ '/privacy.html' | relative_url }}">Read our Privacy Policy →</a>
         </div>
-        <div class="trust-visual">{% include phone.html label="Trust: Data & Backup screen" tone="dark" %}</div>
       </div>
     </div>
   </section>

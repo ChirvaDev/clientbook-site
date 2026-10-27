@@ -1,11 +1,24 @@
 {%- comment -%}
-  iPhone mockup slot.
+  iPhone mockup slot. Image files come from _tools/make_mockups.py (assets/mockups/<name>.webp + .png/.jpg).
+  Framed:       {% include phone.html framed="hero" alt="Appointments screen" %}
+                → PNG with the iPhone already drawn, transparent background
+  Screenshot:   {% include phone.html shot="calendar" alt="Calendar screen" %}
+                → raw screenshot without a device, shown inside the CSS iPhone frame
   Placeholder:  {% include phone.html label="Calendar screen" tone="blue" %}
-  Real mockup:  {% include phone.html src="/assets/mockups/calendar.png" alt="Calendar screen" %}
-  Mockups go to assets/mockups/ (PNG with transparent background, portrait, ~1200px tall).
+  Add loading="eager" for the hero image.
 {%- endcomment -%}
-{%- if include.src -%}
-<img class="phone-img" src="{{ include.src | relative_url }}" alt="{{ include.alt | default: include.label }}" loading="lazy">
+{%- if include.framed -%}
+<picture class="phone-img">
+  <source type="image/webp" srcset="{{ '/assets/mockups/' | append: include.framed | append: '.webp' | relative_url }}">
+  <img src="{{ '/assets/mockups/' | append: include.framed | append: '.png' | relative_url }}" alt="{{ include.alt }}" width="600" height="1218" loading="{{ include.loading | default: 'lazy' }}"{% if include.loading == 'eager' %} fetchpriority="high"{% endif %}>
+</picture>
+{%- elsif include.shot -%}
+<div class="phone phone-shot">
+  <picture>
+    <source type="image/webp" srcset="{{ '/assets/mockups/' | append: include.shot | append: '.webp' | relative_url }}">
+    <img src="{{ '/assets/mockups/' | append: include.shot | append: '.jpg' | relative_url }}" alt="{{ include.alt }}" width="600" height="1304" loading="{{ include.loading | default: 'lazy' }}">
+  </picture>
+</div>
 {%- else -%}
 <div class="phone tone-{{ include.tone | default: 'blue' }}" role="img" aria-label="{{ include.label }}">
   <span class="phone-label">📱 Mockup<br><strong>{{ include.label }}</strong></span>

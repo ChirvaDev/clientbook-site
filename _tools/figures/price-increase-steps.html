@@ -1,0 +1,21 @@
+<meta charset="utf-8"><meta name="out" content="assets/blog/price-increase-message-to-clients/steps"><link rel="stylesheet" href="cb.css">
+<style>
+.g { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.c { border-radius: 22px; padding: 24px 22px 18px; }
+.c.ok { background: var(--soft); } .c.no { background: #f6f7fb; }
+.c h3 { font-size: 20px; letter-spacing: -0.01em; margin-bottom: 18px; }
+.ch { display: flex; align-items: flex-end; gap: 8px; height: 170px; }
+.b { flex: 1; border-radius: 8px 8px 3px 3px; display: flex; align-items: flex-start; justify-content: center; color: #fff; font-size: 14px; font-weight: 700; padding-top: 6px; }
+.ok .b { background: var(--accent); } .no .b { background: #b9bdcc; } .no .b.j { background: var(--red); }
+.yr { display: flex; gap: 8px; margin-top: 8px; } .yr span { flex: 1; text-align: center; font-size: 14px; color: var(--muted); }
+</style>
+<div class="f" id="f"><div class="g" id="g"></div></div>
+<script>
+var min=50, max=74, H=170;
+function chart(cls, title, vals){
+  var h='<div class="c '+cls+'"><h3>'+title+'</h3><div class="ch">';
+  vals.forEach(function(v,i){ var jump = cls=='no' && i==vals.length-1; h+='<div class="b'+(jump?' j':'')+'" style="height:'+((v-min)/(max-min)*H+30)+'px">$'+v+'</div>'; });
+  h+='</div><div class="yr">'; for (var i=1;i<=vals.length;i++) h+='<span>Y'+i+'</span>'; return h+'</div></div>';
+}
+document.getElementById('g').innerHTML = chart('ok','Small yearly steps',[60,63,66,69,72]) + chart('no','One big jump',[60,60,60,60,72]);
+</script>

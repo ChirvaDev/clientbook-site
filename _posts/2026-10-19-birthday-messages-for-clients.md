@@ -3,6 +3,8 @@ title: "50 Happy Birthday Messages for Clients (Copy & Paste)"
 description: "50 ready-to-send birthday messages for salon, nail, lash, spa and barber clients — short texts, warm notes and birthday offers, plus when to send them."
 search_keywords: "birthday happy messages wishes text sms client greeting offer salon nails lashes spa barber"
 topic: clients
+image: /assets/blog/birthday-messages-for-clients/cover.jpg
+cover: true
 cta_title: "Never miss a client's birthday"
 cta_text: "Client Book reminds you on each client's birthday, so you can text them from their card in seconds."
 ---
@@ -22,6 +24,8 @@ Replace **[Name]** with your client's first name, and **[Your name]** with yours
 | **Offer** | Optional. If you include one, keep it simple and give it a deadline. |
 
 The hard part isn't writing the message — it's remembering. Write each client's birthday on their [client record card]({{ '/client-record-card-template' | relative_url }}) or in your client app, and check it every morning.
+
+{% include figure.html src="/assets/blog/birthday-messages-for-clients/anatomy" w=1280 h=728 alt="A birthday text split into four parts: the client's name, a warm wish, an optional offer with a deadline, and your name" caption="A good birthday text in four parts. The offer is optional — if you add one, give it an end date." %}
 
 ## Short birthday texts
 
@@ -99,6 +103,8 @@ Message 17 is the one clients remember. If your notes say they were planning a h
 49. Happy birthday! Fresh cut on your birthday week? Let me know, [Name].
 50. Happy birthday, [Name]! Thanks for sticking with me. Enjoy your day.
 
+{% include figure.html src="/assets/blog/birthday-messages-for-clients/timeline" w=1280 h=422 alt="Birthday timeline: a reminder on the birthday, a text between 9 and 11 am, an offer valid this month, and the client books a visit" caption="Send on the day, keep the offer simple and valid for the birthday month." %}
+
 ## Birthday offer ideas
 
 | Offer | Why it works |
@@ -136,5 +142,7 @@ Ask for the birthday on your client card at the first visit, then keep the list 
 ## Send birthday messages from Client Book
 
 In **Client Book**, add a birthday to each client's card and the app reminds you on the day. Open the client and text them straight from their card — copy one of the messages above, add their name and send. To message several clients at once, select them in your client list and send one message that fills in each client's name automatically.
+
+{% include figure.html src="/assets/blog/birthday-messages-for-clients/app" w=1280 h=1012 alt="Client Book client card on iPhone with the client's photo, tags, next appointment, phone, email and birthday" caption="In Client Book the birthday sits on the client card, next to their phone number, notes and visit history." %}
 
 Keep the birthday next to everything else you know about them — notes, photos and visit history — so message 17 is easy to write. Prefer paper? Use the free [client record card template]({{ '/client-record-card-template' | relative_url }}).

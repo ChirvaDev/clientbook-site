@@ -126,9 +126,14 @@ h1, h2, h3 { letter-spacing: -0.025em; line-height: 1.12; }
   content: ""; position: absolute; top: 12px; left: 50%; transform: translateX(-50%);
   width: 32%; height: 22px; background: #141414; border-radius: 999px;
 }
+.phone-shot { display: block; background: #141414; }
+.phone-shot::before { z-index: 1; }
+.phone-shot img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top; }
 .phone-label { color: rgba(255, 255, 255, 0.92); font-size: 13px; line-height: 1.4; padding: 0 18px; }
 .phone-label strong { font-size: 15px; }
 .phone-img { display: block; width: 100%; max-width: 300px; margin: 0 auto; filter: drop-shadow(0 30px 40px rgba(52, 82, 199, 0.25)); }
+.phone-img img { display: block; width: 100%; height: auto; }
+.feature-visual .phone-img { max-width: 260px; }
 .tone-blue  { background: linear-gradient(160deg, #6f8ff2, #3452c7); }
 .tone-peach { background: linear-gradient(160deg, #ffb48a, #f2709c); }
 .tone-lilac { background: linear-gradient(160deg, #b9a4ff, #6a5ae0); }
@@ -168,13 +173,6 @@ h1, h2, h3 { letter-spacing: -0.025em; line-height: 1.12; }
 .feature-copy h2 { font-size: clamp(30px, 7vw, 44px); margin: 0 0 14px; }
 .feature-copy p:not(.eyebrow) { color: var(--muted); font-size: 18px; margin: 0; }
 
-/* ---------- Tiles ---------- */
-.grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
-.tile { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 18px; }
-.tile .ic { width: 40px; height: 40px; border-radius: 12px; background: var(--accent-soft); display: grid; place-items: center; font-size: 20px; margin-bottom: 12px; }
-.tile h3 { font-size: 16px; margin: 0 0 4px; letter-spacing: -0.01em; line-height: 1.3; }
-.tile p { color: var(--muted); font-size: 14px; line-height: 1.45; margin: 0; }
-
 /* ---------- Chips ---------- */
 .chips { list-style: none; padding: 0; margin: 0 auto; max-width: 820px; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
 .chips li { background: var(--card); border: 1px solid var(--border); border-radius: 999px; padding: 10px 18px; font-weight: 500; }
@@ -187,6 +185,8 @@ h1, h2, h3 { letter-spacing: -0.025em; line-height: 1.12; }
 .trust .link-arrow { color: #9fb4ff; }
 .trust .phone { border-color: #2a2d35; }
 .trust-copy { text-align: center; }
+.trust.solo { text-align: center; }
+.trust.solo .trust-copy { max-width: 640px; margin: 0 auto; text-align: center; }
 @media (prefers-color-scheme: dark) {
   .phone { border-color: #2c2f37; }
   .phone::before { background: #2c2f37; }
@@ -277,10 +277,9 @@ h1, h2, h3 { letter-spacing: -0.025em; line-height: 1.12; }
   .feature-row.reverse .feature-copy { order: 2; }
   .feature-copy { text-align: left; }
 
-  .grid { grid-template-columns: repeat(4, 1fr); gap: 16px; }
-  .tile { padding: 22px; }
-
   .trust { grid-template-columns: 1.1fr 0.9fr; padding: 64px; gap: 48px; }
+  .trust.solo { grid-template-columns: 1fr; }
+  .trust.solo .trust-copy { text-align: center; }
   .trust-copy { text-align: left; }
 
   .cta-band { padding: 72px 32px; }
@@ -295,6 +294,7 @@ h1, h2, h3 { letter-spacing: -0.025em; line-height: 1.12; }
   .hero h1 { font-size: 68px; }
   .phone, .hero-visual .phone, .feature-visual .phone, .trust-visual .phone { max-width: 320px; }
   .phone-img { max-width: 340px; }
+  .feature-visual .phone-img { max-width: 320px; }
 }
 
 @media (prefers-reduced-motion: reduce) {

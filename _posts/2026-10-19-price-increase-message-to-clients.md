@@ -3,6 +3,8 @@ title: "Price Increase Message to Clients: 15 Templates for Beauty Pros"
 description: "How to tell clients about a price increase without losing them: how much notice to give, what to say, and 15 copy-paste texts, emails and posts."
 search_keywords: "price increase raise prices message letter email text template notice clients announcement"
 topic: pricing
+image: /assets/blog/price-increase-message-to-clients/cover.jpg
+cover: true
 cta_title: "Message every client in one go"
 cta_text: "Client Book lets you select clients and send one text that fills in each client's name — perfect for price updates."
 ---
@@ -23,6 +25,8 @@ Below: how much to raise, when to announce it, and 15 messages you can copy and 
 
 Many solo pros raise prices by a small amount once a year rather than a big jump every few years. Small, regular increases are easier for clients to accept and keep up with your costs.
 
+{% include figure.html src="/assets/blog/price-increase-message-to-clients/steps" w=1280 h=724 alt="Two ways to go from $60 to $72 over five years: small yearly steps of $3, or four years at $60 and one jump to $72" caption="Example: both paths end at $72 after five years. Small yearly steps are easier for clients to accept than one big jump." %}
+
 | Approach | When it fits |
 |---|---|
 | Small yearly increase (a few dollars per service) | Your prices are roughly right and costs are creeping up |
@@ -33,6 +37,8 @@ Many solo pros raise prices by a small amount once a year rather than a big jump
 Start from your own numbers, not from the salon down the street. Your rent, time and income goal are what the price has to cover.
 
 ## How much notice to give
+
+{% include figure.html src="/assets/blog/price-increase-message-to-clients/notice" w=1280 h=564 alt="Price increase timeline: announce 2 to 4 weeks before, remind a week before, new prices start on the start date" caption="Announce early, remind once, then switch on a clear start date." %}
 
 - **2–4 weeks** for regular clients is common and fair.
 - **Tell clients who already booked** whether their existing appointment keeps the old price. Honoring it is a nice gesture.
@@ -46,6 +52,8 @@ Start from your own numbers, not from the salon down the street. Your rent, time
 3. The start date.
 4. One short reason, if you want to give one. Rising costs, new training or better products are honest and enough.
 5. An easy next step: book now, reply with questions, or see the new price list.
+
+{% include figure.html src="/assets/blog/price-increase-message-to-clients/anatomy" w=1280 h=810 alt="A price increase text split into five parts: thank-you, new price, start date, one short reason and an easy next step" caption="All five parts fit in one short text." %}
 
 Skip long explanations and apologies. A confident, friendly message reads as professional; a nervous one invites pushback.
 
@@ -132,5 +140,7 @@ Thank them for telling you, explain briefly, and stay calm. Some clients may lea
 ## Update your prices in Client Book
 
 In **Client Book**, every service has its own price and duration. Update them in one place, then let clients know: select the clients you want to tell in your client list and send one text that fills in each client's name — copy any message above and adjust it. Your income and costs show side by side, so you can see what the new prices do to your month.
+
+{% include figure.html src="/assets/blog/price-increase-message-to-clients/app" w=1280 h=1012 alt="Client Book Overview on iPhone: monthly profit goal, revenue, expenses, profit, appointments and clients" caption="Client Book shows revenue, costs and profit side by side." %}
 
 Not sure what your new price should be? Work it out first with the free [service price calculator]({{ '/service-price-calculator' | relative_url }}).

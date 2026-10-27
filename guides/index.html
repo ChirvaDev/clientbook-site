@@ -17,12 +17,7 @@ search_keywords: "guides articles blog tips tools templates free"
     <h2 class="g-title">Free tools</h2>
     <div class="tool-grid">
       {%- for t in site.data.tools %}
-      <a class="tool" href="{{ t.url | relative_url }}">
-        <span class="tool-ic"><svg viewBox="0 0 24 24" aria-hidden="true">{{ t.icon }}</svg></span>
-        <h3>{{ t.title }}</h3>
-        <p>{{ t.desc }}</p>
-        <span class="tool-go">{{ t.go }} →</span>
-      </a>
+      {% include tool-card.html t=t %}
       {%- endfor %}
     </div>
   </section>
@@ -31,12 +26,7 @@ search_keywords: "guides articles blog tips tools templates free"
     <h2 class="g-title">Free templates</h2>
     <div class="tool-grid">
       {%- for t in site.data.templates %}
-      <a class="tool" href="{{ t.url | relative_url }}">
-        <span class="tool-ic"><svg viewBox="0 0 24 24" aria-hidden="true">{{ t.icon }}</svg></span>
-        <h3>{{ t.title }}</h3>
-        <p>{{ t.desc }}</p>
-        <span class="tool-go">{{ t.go }} →</span>
-      </a>
+      {% include tool-card.html t=t %}
       {%- endfor %}
     </div>
   </section>
