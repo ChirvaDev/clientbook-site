@@ -1,0 +1,165 @@
+---
+layout: default
+title: "No-Show Calculator: Your No-Show Rate and What It Costs"
+description: "Free no-show calculator for salons and beauty pros: your no-show rate, what missed appointments cost a month and a year, and what a fee would recover."
+permalink: /no-show-calculator
+ct_key: t-no-show-calculator
+search_title: "No-show cost calculator"
+search_type: Tool
+search_keywords: "no show calculator rate percentage cost missed appointments late cancellation lost revenue salon fee policy how much"
+---
+<main class="wrap tpl-page calc">
+  <header class="tpl-head">
+    <p class="eyebrow">Free tool</p>
+    <h1>No-show calculator</h1>
+    <p class="lead">What's your no-show rate, and how much do no-shows and last-minute cancellations really cost you? Enter your usual price and how often it happens, and see your rate, the money and hours you lose, and how much a cancellation fee would bring back.</p>
+  </header>
+
+  <div class="calc-grid">
+    <form class="calc-form card" id="nf" onsubmit="return false" aria-label="No-show calculator">
+      <fieldset>
+        <legend>Your appointments</legend>
+        <label>Average price per appointment
+          <div class="money"><i class="cur">$</i><input id="price" type="number" inputmode="decimal" min="0" step="5" value="70"></div></label>
+        <label>Average length, minutes
+          <input id="mins" type="number" inputmode="decimal" min="5" max="600" step="5" value="75"></label>
+        <label>Months you work per year <span>minus holidays</span>
+          <input id="months" type="number" inputmode="decimal" min="1" max="12" step="1" value="11"></label>
+        <label>Currency
+          <select id="cur"><option value="$">$</option><option value="£">£</option><option value="€">€</option><option value="A$">A$</option><option value="C$">C$</option></select></label>
+      </fieldset>
+      <fieldset>
+        <legend>Missed appointments</legend>
+        <label>Appointments booked per month <span>all of them, incl. missed</span>
+          <input id="booked" type="number" inputmode="decimal" min="0" step="5" value="80"></label>
+        <label>No-shows per month <span>didn't come, didn't tell you</span>
+          <input id="ns" type="number" inputmode="decimal" min="0" step="1" value="4"></label>
+        <label>Late cancellations per month <span>less notice than your policy</span>
+          <input id="lc" type="number" inputmode="decimal" min="0" step="1" value="4"></label>
+        <label>Late cancellations you manage to refill, %
+          <input id="refill" type="number" inputmode="decimal" min="0" max="100" step="5" value="25"></label>
+      </fieldset>
+      <fieldset>
+        <legend>With a cancellation policy (optional)</legend>
+        <label>No-show fee, % of the price
+          <input id="nsfee" type="number" inputmode="decimal" min="0" max="100" step="10" value="100"></label>
+        <label>Late-cancel fee, % of the price
+          <input id="lcfee" type="number" inputmode="decimal" min="0" max="100" step="10" value="50"></label>
+        <label>Fees you'd actually collect, % <span>some you'll waive or never get</span>
+          <input id="collect" type="number" inputmode="decimal" min="0" max="100" step="10" value="70"></label>
+      </fieldset>
+    </form>
+
+    <section class="calc-out card" aria-live="polite">
+      <p class="out-label">You lose every month</p>
+      <p class="out-big" id="oMonth">—</p>
+      <p class="out-sub">That's <strong id="oYear">—</strong> a year</p>
+      <table class="out-table">
+        <tr><td>Your no-show rate</td><td id="oRate">—</td></tr>
+        <tr><td>Late-cancellation rate</td><td id="oLcRate">—</td></tr>
+        <tr><td>From no-shows</td><td id="oNs">—</td></tr>
+        <tr><td>From late cancellations</td><td id="oLc">—</td></tr>
+        <tr><td>Empty hours a month</td><td id="oHours">—</td></tr>
+        <tr><td>Empty slots a year</td><td id="oSlots">—</td></tr>
+      </table>
+      <p class="cmp-out ok" id="oFee">—</p>
+    </section>
+  </div>
+
+  <aside class="cta-band">
+    <img src="{{ '/assets/icon.jpg' | relative_url }}" alt="Client Book app icon" width="72" height="72">
+    <h2>Fewer forgotten appointments</h2>
+    <p>Client Book prepares a confirmation and a reminder text for every appointment and nudges you when it's time to send. Add your cancellation policy to the text once.</p>
+    {% include app-store-button.html ct="t-no-show-calculator-cta" qr="qr-no-show-calculator" %}
+  </aside>
+
+  <article class="tpl-doc">
+    <h2>How the calculator works</h2>
+    <p>A no-show is a slot you kept free and couldn't sell. A late cancellation is the same, unless someone else takes the slot. So the calculator counts:</p>
+    <ol>
+      <li><strong>No-shows</strong> × your average price.</li>
+      <li><strong>Late cancellations you couldn't refill</strong> × your average price.</li>
+      <li>Add them up for the month, then multiply by the months you work.</li>
+      <li><strong>With a policy:</strong> no-show fee + late-cancel fee on the slots you couldn't refill, times the share of fees you'd really collect.</li>
+    </ol>
+    {% include figure.html src="/assets/blog/no-show-calculator/formula" w=1280 h=906 alt="No-show cost example: 4 no-shows a month at $70 is $280, plus 4 late cancellations with 75% not refilled is $210, so $490 lost a month and $5,390 over 11 working months" caption="With the default numbers. Long services such as color, extensions or full lash sets make the total grow fast." %}
+    <p>It doesn't count products, because you didn't use them. It also leaves out the hidden cost: the client on your waitlist who wanted that slot and booked somewhere else.</p>
+
+    <h2>How to calculate your no-show rate</h2>
+    <p><strong>No-show rate = no-shows ÷ all appointments booked × 100.</strong> With 4 no-shows out of 80 bookings a month, your no-show rate is 5%. Count late cancellations separately: they're a different problem, and a waitlist can fix some of them.</p>
+    <p>Track it for a month or two before you change anything. Mark "NS" and "LC" next to the appointment in your <a href="{{ '/appointment-book-template' | relative_url }}">appointment book</a> or calendar, then compare after you start sending reminders or add a policy.</p>
+
+    <h2>What it costs by profession</h2>
+    <p>Same 4 no-shows and 4 late cancellations a month (25% refilled), 11 working months:</p>
+    <table>
+      <thead><tr><th>Typical appointment</th><th>Price</th><th>Lost a month</th><th>Lost a year</th></tr></thead>
+      <tbody>
+        <tr><td>Brow wax &amp; tint</td><td>$35</td><td>$245</td><td>$2,695</td></tr>
+        <tr><td>Gel manicure</td><td>$50</td><td>$350</td><td>$3,850</td></tr>
+        <tr><td>Women's cut &amp; blow-dry</td><td>$70</td><td>$490</td><td>$5,390</td></tr>
+        <tr><td>Lash fill</td><td>$75</td><td>$525</td><td>$5,775</td></tr>
+        <tr><td>Root color</td><td>$110</td><td>$770</td><td>$8,470</td></tr>
+        <tr><td>Full lash set or extensions</td><td>$180</td><td>$1,260</td><td>$13,860</td></tr>
+      </tbody>
+    </table>
+    <p class="fine">Example prices only. Put your own numbers into the calculator above.</p>
+
+    <h2>How to bring the number down</h2>
+    <ul>
+      <li><strong>Send a reminder 24–48 hours before</strong> and ask the client to reply. Most no-shows simply forgot.</li>
+      <li><strong>Have a clear policy</strong> — notice, late-cancel fee, no-show fee — and put it in the booking confirmation. Copy-paste wording is in our <a href="{{ '/guides/salon-no-show-policy/' | relative_url }}">salon no-show policy guide</a>.</li>
+      <li><strong>Take a deposit</strong> for new clients and long services.</li>
+      <li><strong>Keep a waitlist,</strong> so late cancellations get refilled. Every refilled slot comes straight off the total above.</li>
+      <li><strong>Write down who misses.</strong> Note it on the client's <a href="{{ '/client-record-card-template' | relative_url }}">record card</a> or in your <a href="{{ '/appointment-book-template' | relative_url }}">appointment book</a>, so repeat no-shows get a deposit rule.</li>
+    </ul>
+    <p>Missed slots also mean your real income is lower than your price list suggests. If the number above surprised you, check your prices with the <a href="{{ '/service-price-calculator' | relative_url }}">service price calculator</a>.</p>
+
+    <h2>Questions</h2>
+    {% for item in site.data.no_show_calc_faq %}
+    <p><strong>{{ item.q }}</strong><br>{{ item.a }}</p>
+    {% endfor %}
+  </article>
+
+  {% include related.html %}
+</main>
+
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  function num(id, d) { var v = parseFloat($(id).value); return isFinite(v) && v >= 0 ? v : d; }
+  function pct(id) { return Math.min(num(id, 0), 100) / 100; }
+  function whole(v, cur) { return cur + Math.round(v).toLocaleString('en-US'); }
+  function calc() {
+    var cur = $('cur').value;
+    document.querySelectorAll('.cur').forEach(function (e) { e.textContent = cur; });
+    var price = num('price', 0), mins = num('mins', 0), months = Math.min(num('months', 0), 12);
+    var ns = num('ns', 0), lc = num('lc', 0), lost = lc * (1 - pct('refill'));
+    var nsCost = ns * price, lcCost = lost * price, month = nsCost + lcCost;
+    $('oMonth').textContent = whole(month, cur);
+    $('oYear').textContent = whole(month * months, cur);
+    var booked = num('booked', 0);
+    $('oRate').textContent = booked > 0 ? (Math.round(ns / booked * 1000) / 10) + '%' : '—';
+    $('oLcRate').textContent = booked > 0 ? (Math.round(lc / booked * 1000) / 10) + '%' : '—';
+    $('oNs').textContent = whole(nsCost, cur);
+    $('oLc').textContent = whole(lcCost, cur);
+    $('oHours').textContent = (Math.round((ns + lost) * mins / 60 * 10) / 10) + ' h';
+    $('oSlots').textContent = Math.round((ns + lost) * months).toLocaleString('en-US');
+    var back = (nsCost * pct('nsfee') + lcCost * pct('lcfee')) * pct('collect');
+    $('oFee').textContent = month > 0
+      ? 'A cancellation policy would bring back about ' + whole(back, cur) + ' a month (' + whole(back * months, cur) + ' a year) — and the reminders that come with it usually mean fewer no-shows in the first place.'
+      : 'No missed appointments? Nice — keep sending reminders.';
+  }
+  document.querySelectorAll('#nf input, #nf select').forEach(function (e) { e.addEventListener('input', calc); });
+  calc();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [{% for item in site.data.no_show_calc_faq %}
+    {"@type": "Question", "name": {{ item.q | jsonify }}, "acceptedAnswer": {"@type": "Answer", "text": {{ item.a | jsonify }}}}{% unless forloop.last %},{% endunless %}{% endfor %}
+  ]
+}
+</script>

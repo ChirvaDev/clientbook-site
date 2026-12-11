@@ -1,0 +1,20 @@
+<meta charset="utf-8"><meta name="out" content="assets/blog/no-show-calculator/formula"><link rel="stylesheet" href="cb.css">
+<style>
+.r { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 16px; padding: 18px 22px; border-radius: 18px; background: #f6f7fb; }
+.r + .r { margin-top: 10px; }
+.r small { display: block; font-size: 15px; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; margin-bottom: 4px; }
+.r b { font-size: 21px; letter-spacing: -0.01em; }
+.r strong { font-size: 30px; letter-spacing: -0.03em; }
+.op { text-align: center; font-size: 26px; font-weight: 700; color: var(--muted); line-height: 1; margin: 6px 0; }
+.tot { background: #fdeeee; } .tot strong { color: var(--red); font-size: 38px; }
+.yr { margin-top: 12px; text-align: right; font-size: 19px; color: var(--muted); font-weight: 600; }
+.yr b { color: var(--ink, #141414); }
+</style>
+<div class="f" id="f">
+  <div class="r"><div><small>No-shows</small><b>4 a month × $70</b></div><strong>$280</strong></div>
+  <div class="op">+</div>
+  <div class="r"><div><small>Late cancellations</small><b>4 × $70 × 75% you couldn't refill</b></div><strong>$210</strong></div>
+  <div class="op">=</div>
+  <div class="r tot"><div><small>Lost every month</small><b>7 empty slots, 8¾ hours</b></div><strong>$490</strong></div>
+  <div class="yr">Over 11 working months: <b>$5,390</b></div>
+</div>

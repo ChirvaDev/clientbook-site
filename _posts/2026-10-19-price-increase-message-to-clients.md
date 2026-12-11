@@ -1,10 +1,12 @@
 ---
-title: "Price Increase Message to Clients: 15 Templates for Beauty Pros"
+title: "Price Increase Message & Letter to Clients: 15 Templates"
 description: "How to tell clients about a price increase without losing them: how much notice to give, what to say, and 15 copy-paste texts, emails and posts."
 search_keywords: "price increase raise prices message letter email text template notice clients announcement"
 topic: pricing
 image: /assets/blog/price-increase-message-to-clients/cover.jpg
 cover: true
+thumb: /assets/blog/price-increase-message-to-clients/thumb
+thumb_alt: "Nail technician texting a client at her manicure table"
 cta_title: "Message every client in one go"
 cta_text: "Client Book lets you select clients and send one text that fills in each client's name — perfect for price updates."
 ---

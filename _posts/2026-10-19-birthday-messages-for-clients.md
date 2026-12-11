@@ -1,15 +1,17 @@
 ---
-title: "50 Happy Birthday Messages for Clients (Copy & Paste)"
-description: "50 ready-to-send birthday messages for salon, nail, lash, spa and barber clients — short texts, warm notes and birthday offers, plus when to send them."
+title: "50 Birthday Wishes & Messages for Clients (Copy & Paste)"
+description: "50 ready-to-send birthday wishes and messages for clients and customers — short texts, warm notes and birthday offers for salon, nail, lash, spa and barber clients."
 search_keywords: "birthday happy messages wishes text sms client greeting offer salon nails lashes spa barber"
 topic: clients
 image: /assets/blog/birthday-messages-for-clients/cover.jpg
 cover: true
+thumb: /assets/blog/birthday-messages-for-clients/thumb
+thumb_alt: "Beauty pro holding a phone next to a wrapped gift and flowers on a studio counter"
 cta_title: "Never miss a client's birthday"
 cta_text: "Client Book reminds you on each client's birthday, so you can text them from their card in seconds."
 ---
 
-**A good birthday message for a client is short, personal and sent on the day — by text, from you, with their name in it.** Below are 50 messages you can copy and paste, grouped by tone and by service, plus a few birthday offer ideas that bring clients back without feeling pushy.
+**A good birthday message for a client is short, personal and sent on the day — by text, from you, with their name in it.** Below are 50 birthday wishes for clients you can copy and paste, grouped by tone and by service, plus a few birthday offer ideas that bring clients back without feeling pushy.
 
 Replace **[Name]** with your client's first name, and **[Your name]** with yours.
 
@@ -115,7 +117,7 @@ Message 17 is the one clients remember. If your notes say they were planning a h
 | "Bring a friend" offer | Brings in a new client at the same time |
 | A small gift at their next visit | Personal, and it doesn't train clients to wait for discounts |
 
-Whatever you choose, give it a deadline ("valid this month") so it gets used, and offer the same thing to every client so nobody feels left out.
+Whatever you choose, give it a deadline ("valid this month") so it gets used, and offer the same thing to every client so nobody feels left out. Before you pick a discount, check it still leaves you above your minimum price in the [salon price calculator]({{ '/service-price-calculator' | relative_url }}).
 
 ## Common mistakes
 
@@ -124,6 +126,7 @@ Whatever you choose, give it a deadline ("valid this month") so it gets used, an
 - **Group messages that look like group messages.** Always use their first name.
 - **Texting at night or too early.** Mid-morning is safe in any time zone your clients are in.
 - **Messaging clients who didn't share their birthday.** Only use birthdays clients gave you, and respect anyone who asked not to receive messages.
+- **Only texting when you want something.** Birthday wishes, thank-yous and reminders build the goodwill that makes a [price increase message]({{ '/guides/price-increase-message-to-clients/' | relative_url }}) or your [no-show policy]({{ '/guides/salon-no-show-policy/' | relative_url }}) easier to accept.
 
 ## Questions
 

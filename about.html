@@ -1,0 +1,114 @@
+---
+layout: default
+title: "About Client Book: Features, Pricing & Who It's For"
+description: "Client Book in one page: an iPhone appointment book and client list for solo service pros. Features, what's free, Premium pricing, privacy and limits."
+permalink: /about
+ct_key: about
+last_modified_at: 2026-12-10
+search_title: "About Client Book — features & pricing"
+search_type: Page
+search_keywords: "about client book app facts features pricing price cost free premium lifetime subscription who is it for privacy iphone ipad android online booking"
+---
+{%- assign f = site.data.app_facts -%}
+<main class="wrap doc post">
+  <article>
+    <h1>About Client Book</h1>
+    <p class="updated">Facts checked {{ f.checked }}</p>
+
+    <div class="card"><p><strong>Client Book is an appointment book and client list for the iPhone, made for solo service pros who book their own clients</strong> — hairstylists, barbers, nail and lash artists, estheticians, tattoo artists, massage therapists, groomers and trainers. It keeps your schedule, client notes and photos, and your income in one place. There is no account, and everything stays on your device.</p></div>
+
+    <h2>Quick facts</h2>
+    <table>
+      <tbody>
+        <tr><th scope="row">What it is</th><td>Appointment book + client records + income tracker</td></tr>
+        <tr><th scope="row">Made for</th><td>Self-employed and booth-renting service pros who manage their own book</td></tr>
+        <tr><th scope="row">Platforms</th><td>{{ f.platforms }} ({{ f.min_ios }}). No Android or web version yet</td></tr>
+        <tr><th scope="row">App language</th><td>{{ f.app_language }}</td></tr>
+        <tr><th scope="row">Price</th><td>{{ f.price_free }}. Premium: {{ f.premium_weekly }}, or {{ f.premium_lifetime }}</td></tr>
+        <tr><th scope="row">Account</th><td>None. No sign-up, email or password</td></tr>
+        <tr><th scope="row">Where data lives</th><td>On your device only. No servers store your clients or appointments</td></tr>
+        <tr><th scope="row">Export &amp; backup</th><td>{{ f.free_data }}</td></tr>
+        <tr><th scope="row">Ads and tracking</th><td>None</td></tr>
+        <tr><th scope="row">Online booking for clients</th><td>No — you book clients yourself (see below)</td></tr>
+        <tr><th scope="row">Booking fees or commission</th><td>None</td></tr>
+      </tbody>
+    </table>
+
+    <h2>What Client Book does</h2>
+    <ul>
+      <li><strong>Appointments</strong> — book a client, services and time in a few taps; day and month views; repeat visits (weekly, every 2 or 4 weeks, monthly); a warning before you double-book; an address for mobile visits.</li>
+      <li><strong>Client cards</strong> — contact details, notes, tags, birthday, full visit history and a photo gallery with a caption on every photo (color formulas, nail sets, before and after).</li>
+      <li><strong>Reminders</strong> — notifications before your appointments, on client birthdays and when it's time to send a reminder text.</li>
+      <li><strong>Messages</strong> — ready-made texts (confirmation, reminder, follow-up, rebooking) that fill in the client's name, date and time. You send them from your own Messages app, to one client or a group.</li>
+      <li><strong>Services</strong> — your price list with durations and colors, preset for your profession.</li>
+      <li><strong>Money</strong> — income, tips and expenses, profit, a monthly income goal and simple analytics.</li>
+      <li><strong>Your data</strong> — import clients from Contacts or a CSV file; export to CSV and back up everything to one file. Export and backup are free, so your client list is never locked in.</li>
+    </ul>
+
+    <h2>What's free and what's Premium</h2>
+    {% include figure.html src="/assets/blog/about/free-premium" w=1280 h=946 alt="Client Book Free: clients, cards and photos, services, reminders and birthdays, message templates, day view, CSV export and backup, 10 appointments in total and 10 texts a month. Premium, $4.99 a week or $39.99 once: unlimited appointments and texts, month calendar, income and expenses, monthly goal and analytics" caption="Prices in US dollars; your local App Store price may differ." %}
+    <table>
+      <thead><tr><th>Free</th><th>Premium</th></tr></thead>
+      <tbody>
+        <tr><td>Clients, client cards and photos, services, reminders, message templates, day view, CSV export and full backup. {{ f.free_limits }}.</td><td>{{ f.premium_unlocks | capitalize }}.</td></tr>
+        <tr><td>No time limit</td><td>{{ f.premium_weekly }}, or {{ f.premium_lifetime }}. Billed through the App Store; cancel anytime in your Apple ID settings.</td></tr>
+      </tbody>
+    </table>
+
+    {% include figure.html src="/assets/blog/about/app" w=1280 h=1012 alt="Client Book on iPhone: appointments, client cards with photos, reminder texts and income tracking" caption="Everything lives on your iPhone. No account, no ads." %}
+
+    <h2>What Client Book doesn't do</h2>
+    <p>Being clear about this saves you time:</p>
+    <ul>
+      <li><strong>No online booking page.</strong> Clients can't pick a time themselves. If you want clients to book online, a booking platform such as Square Appointments, Fresha, Booksy or GlossGenius is a better fit — see our <a href="{{ '/guides/best-client-book-apps/' | relative_url }}">honest comparison</a>.</li>
+      <li><strong>No automatic texts.</strong> Client Book prepares the message; you press send. That's why there is no account, server or per-text fee.</li>
+      <li><strong>No payments or card reader.</strong> You record what you were paid; the money moves however you already take it.</li>
+      <li><strong>No team calendars.</strong> It's built for one person's book.</li>
+    </ul>
+
+    <h2>Who it's a good fit for</h2>
+    <ul>
+      <li>You book clients yourself by text, DM or phone and want something better than a paper book, Notes or a spreadsheet.</li>
+      <li>You want client history and photos on hand without a monthly salon-software bill or booking fees.</li>
+      <li>You care that your client list isn't on someone else's server.</li>
+    </ul>
+
+    <h2>Free tools from Client Book</h2>
+    <p>Not ready for an app? Start with our free tools: a <a href="{{ '/appointment-book-template' | relative_url }}">printable appointment book</a>, a <a href="{{ '/client-record-card-template' | relative_url }}">client record card</a>, the <a href="{{ '/service-price-calculator' | relative_url }}">salon price calculator</a> and the <a href="{{ '/no-show-calculator' | relative_url }}">no-show calculator</a>. Comparing apps? See our <a href="{{ '/guides/best-client-book-apps/' | relative_url }}">honest comparison of client book apps</a>.</p>
+
+    <h2>Privacy</h2>
+    <p>Client Book has no accounts and no servers that hold your client data. The app doesn't use advertising or analytics trackers. Read the <a href="{{ '/privacy.html' | relative_url }}">Privacy Policy</a>.</p>
+
+    <h2>Contact</h2>
+    <p>Questions, ideas or press: <a href="mailto:{{ site.email }}">{{ site.email }}</a>. Help: <a href="{{ '/support.html' | relative_url }}">Support</a>.</p>
+  </article>
+
+  <aside class="card cta">
+    <img src="{{ '/assets/icon.jpg' | relative_url }}" alt="Client Book app icon">
+    <div>
+      <p><strong>Try Client Book</strong><br>Free to download for iPhone and iPad.</p>
+      {% include app-store-button.html ct="about-end" qr="qr-guide" %}
+    </div>
+  </aside>
+</main>
+
+{%- if site.app_store_id and site.app_store_id != "" %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Client Book",
+  "description": "Appointment book and client list for solo service pros. No account; data stays on the device.",
+  "operatingSystem": "iOS, iPadOS",
+  "applicationCategory": "BusinessApplication",
+  "inLanguage": "en",
+  "url": "{{ site.url }}/about",
+  "downloadUrl": "https://apps.apple.com/app/id{{ site.app_store_id }}",
+  "offers": [
+    {"@type": "Offer", "name": "Free", "price": "0", "priceCurrency": "USD"},
+    {"@type": "Offer", "name": "Premium weekly", "price": "4.99", "priceCurrency": "USD"},
+    {"@type": "Offer", "name": "Premium lifetime", "price": "39.99", "priceCurrency": "USD"}
+  ]
+}
+</script>
+{%- endif %}

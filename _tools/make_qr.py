@@ -9,7 +9,7 @@ import pathlib, re, sys
 import segno
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-PLACES = ["qr-hero", "qr-cta", "qr-record-card", "qr-nail-form", "qr-massage-form", "qr-facial-form", "qr-appointment-book", "qr-price-calculator", "qr-guide"]
+PLACES = ["qr-hero", "qr-cta", "qr-record-card", "qr-nail-form", "qr-massage-form", "qr-facial-form", "qr-appointment-book", "qr-price-calculator", "qr-booth-rent", "qr-guide", "qr-no-show-calculator", "qr-color-form", "qr-lash-form", "qr-wax-form", "qr-lift-form"]
 
 config = (ROOT / "_config.yml").read_text()
 app_id = re.search(r'^app_store_id:\s*"(\d*)"', config, re.M).group(1)

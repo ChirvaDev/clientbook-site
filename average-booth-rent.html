@@ -1,0 +1,235 @@
+---
+layout: default
+title: "Average Booth Rent in 2026: What Salon Pros Pay"
+description: "Average booth rent for hairstylists, barbers, nail techs, estheticians and tattoo artists, with sources, city prices and a rent vs commission calculator."
+permalink: /average-booth-rent
+ct_key: t-booth-rent
+image: /assets/blog/average-booth-rent/cover.jpg
+last_modified_at: 2026-11-01
+search_title: "Average booth rent & calculator"
+search_type: Tool
+search_keywords: "booth rent rental chair suite average cost how much per week month commission break even calculator hairstylist barber nail tech tattoo esthetician lash"
+---
+<main class="wrap tpl-page calc">
+  <header class="tpl-head">
+    <p class="eyebrow">Free tool &amp; price data · Updated November 2026</p>
+    <h1>Average booth rent: what salon pros pay</h1>
+    <p class="lead"><strong>Most booth rent falls around $150–$400 a week, or about $650–$1,730 a month.</strong> Vagaro puts the median at $200–$250 a week. Your real number depends on your city, your profession and what the rent includes, so compare it with what you'd keep on commission below.</p>
+  </header>
+
+  <div class="calc-grid">
+    <form class="calc-form card" id="rf" onsubmit="return false" aria-label="Booth rent vs commission calculator">
+      <fieldset>
+        <legend>Your work</legend>
+        <label>Service sales per week <span>before tips</span>
+          <div class="money"><i class="cur">$</i><input id="sales" type="number" inputmode="decimal" min="0" step="50" value="1500"></div></label>
+        <label>Weeks you work per year <span>rent is still due in the others</span>
+          <input id="weeks" type="number" inputmode="decimal" min="1" max="52" step="1" value="48"></label>
+        <label>Average price per client <span>optional, for the client count</span>
+          <div class="money"><i class="cur">$</i><input id="ticket" type="number" inputmode="decimal" min="0" step="5" value="75"></div></label>
+      </fieldset>
+      <fieldset>
+        <legend>On commission</legend>
+        <label>Share you keep, %
+          <input id="keep" type="number" inputmode="decimal" min="0" max="100" step="5" value="50"></label>
+      </fieldset>
+      <fieldset>
+        <legend>On booth rent</legend>
+        <label>Rent per week
+          <div class="money"><i class="cur">$</i><input id="rent" type="number" inputmode="decimal" min="0" step="10" value="250"></div></label>
+        <label>Products per week <span>what you'd buy yourself</span>
+          <div class="money"><i class="cur">$</i><input id="prod" type="number" inputmode="decimal" min="0" step="5" value="40"></div></label>
+        <label>Other costs per month <span>insurance, software, licence…</span>
+          <div class="money"><i class="cur">$</i><input id="other" type="number" inputmode="decimal" min="0" step="10" value="100"></div></label>
+        <label>Card fees, % of sales
+          <input id="card" type="number" inputmode="decimal" min="0" max="20" step="0.1" value="3"></label>
+      </fieldset>
+    </form>
+
+    <section class="calc-out card" aria-live="polite">
+      <p class="out-label" id="oLabel">Booth rent leaves you</p>
+      <p class="out-big" id="oDiff">—</p>
+      <p class="out-sub">a year compared with commission, before tax</p>
+      <table class="out-table">
+        <tr><td>You keep on commission</td><td id="oCom">—</td></tr>
+        <tr><td>You keep on booth rent</td><td id="oRent">—</td></tr>
+        <tr><td>Break-even sales per week</td><td id="oBreak">—</td></tr>
+        <tr><td>Clients a week to break even</td><td id="oClients">—</td></tr>
+        <tr><td>Rent as a share of your sales</td><td id="oShare">—</td></tr>
+      </table>
+      <p class="fine">Tips aren't counted. On booth rent you usually pay all of your self-employment tax, so set money aside for that.</p>
+    </section>
+  </div>
+
+  <aside class="cta-band">
+    <img src="{{ '/assets/icon.jpg' | relative_url }}" alt="Client Book app icon" width="72" height="72">
+    <h2>Renting a booth? Keep your own books</h2>
+    <p>Client Book keeps your appointments, client cards and income in one place on your iPhone, so you can see whether the rent is paying off.</p>
+    {% include app-store-button.html ct="t-booth-rent-cta" qr="qr-booth-rent" %}
+  </aside>
+
+  <article class="tpl-doc">
+    <h2>Booth rent by profession</h2>
+    <p>No official survey tracks booth rent, so the figures below are published estimates and asking prices. Weekly figures in the Booksy column are its monthly numbers × 12 ÷ 52.</p>
+    {% include figure.html src="/assets/blog/average-booth-rent/by-profession" w=1280 h=978 alt="Range chart of weekly booth rent: lash artist $92 to $231, barber $115 to $277, nail tech $92 to $300, esthetician $138 to $400, hairstylist $150 to $400, salon suite $250 to $600 or more" caption="Lowest to highest figure across Vagaro and Booksy. High-end salons and big cities can go well above these." %}
+    <table>
+      <thead><tr><th>Profession</th><th>Vagaro, per week</th><th>Booksy, per month</th><th>Booksy, per week</th><th>SalonRenter listings, average</th></tr></thead>
+      <tbody>
+        <tr><td>Hairstylist</td><td>$150–$400</td><td>$800–$1,600</td><td>$185–$369</td><td>—</td></tr>
+        <tr><td>Barber</td><td>—</td><td>$500–$1,200</td><td>$115–$277</td><td>$223 a week (30 listings)</td></tr>
+        <tr><td>Nail tech</td><td>$100–$300</td><td>$400–$1,200</td><td>$92–$277</td><td>$252 a week</td></tr>
+        <tr><td>Esthetician</td><td>$150–$400</td><td>$600–$1,400</td><td>$138–$323</td><td>—</td></tr>
+        <tr><td>Lash artist</td><td>—</td><td>$400–$1,000</td><td>$92–$231</td><td>—</td></tr>
+        <tr><td>Tattoo artist</td><td>—</td><td>—</td><td>—</td><td>$271 a week (about 130 listings)</td></tr>
+      </tbody>
+    </table>
+
+    <h2>Booth rent by area</h2>
+    <table>
+      <thead><tr><th>Area</th><th>Per week</th><th>About per month</th></tr></thead>
+      <tbody>
+        <tr><td>Major metro</td><td>$300–$600+</td><td>$1,300–$2,600+</td></tr>
+        <tr><td>Suburb</td><td>$150–$350</td><td>$650–$1,520</td></tr>
+        <tr><td>Mid-size city</td><td>$150–$300</td><td>$650–$1,300</td></tr>
+        <tr><td>Small town</td><td>$100–$200</td><td>$430–$870</td></tr>
+      </tbody>
+    </table>
+    <p class="fine">Weekly ranges from Vagaro (December 2025).</p>
+
+    <h3>Asking prices in some big cities</h3>
+    <table>
+      <thead><tr><th>City</th><th>Type</th><th>Average asking rent, per week</th></tr></thead>
+      <tbody>
+        <tr><td>New York City</td><td>Nail tech</td><td>$519</td></tr>
+        <tr><td>New York City</td><td>Chair or booth</td><td>$377</td></tr>
+        <tr><td>Los Angeles</td><td>Nail tech</td><td>$422</td></tr>
+        <tr><td>Los Angeles</td><td>Barber</td><td>$405</td></tr>
+        <tr><td>San Francisco</td><td>Barber</td><td>$658</td></tr>
+        <tr><td>Houston</td><td>Barber</td><td>$431</td></tr>
+        <tr><td>Chicago</td><td>Barber</td><td>$297</td></tr>
+        <tr><td>Seattle</td><td>Barber</td><td>$215</td></tr>
+        <tr><td>San Antonio</td><td>Barber</td><td>$201</td></tr>
+        <tr><td>Raleigh</td><td>Nail tech</td><td>$188</td></tr>
+      </tbody>
+    </table>
+    <p class="fine">From SalonRenter listings. Many cities have only a handful of listings, so one expensive salon can move the average a lot. Use these as a starting point and compare them with local listings.</p>
+
+    <h2>Booth or salon suite?</h2>
+    <p>A suite is your own room with a door, and it usually costs more than a chair on a shared floor. Vagaro lists suites at $250–$600+ a week. SalonRenter's 17 Phenix Salon Suites listings averaged about $272 a week.</p>
+    <table>
+      <thead><tr><th>City</th><th>One-person suite, per week</th></tr></thead>
+      <tbody>
+        <tr><td>New York City</td><td>$495–$936</td></tr>
+        <tr><td>Los Angeles</td><td>$395–$723</td></tr>
+        <tr><td>Miami</td><td>$450–$723</td></tr>
+        <tr><td>Chicago</td><td>$460–$651</td></tr>
+        <tr><td>Dallas</td><td>$325–$713</td></tr>
+        <tr><td>Houston</td><td>$300–$615</td></tr>
+        <tr><td>Atlanta</td><td>$350–$450</td></tr>
+        <tr><td>Denver</td><td>$325–$557</td></tr>
+      </tbody>
+    </table>
+    <p class="fine">IMAGE Studios' own estimates for 2026. It sells suites, so compare these with other local options.</p>
+
+    <h2>Booth rent or commission?</h2>
+    <p>On commission the salon takes a share of every service. Booth rent is a fixed bill, so it hurts in a slow week and pays off in a busy one. The turning point is your break-even:</p>
+    <p><strong>Break-even sales per week</strong> = (yearly rent + yearly other costs + yearly products) ÷ weeks worked ÷ (1 − card fee % − share you keep on commission)</p>
+    {% include figure.html src="/assets/blog/average-booth-rent/break-even" w=1280 h=760 alt="At $500 of sales a week booth rent leaves $4,840 less than commission. At $715 the two are about equal. At $1,500 booth rent leaves $17,720 more." caption="Calculator defaults: $250 rent, 50% commission, 48 weeks worked, $40 products a week, $100 other costs a month, 3% card fees." %}
+    <p>Use what you actually billed over the last few months, not your best month. If your break-even is close to your normal week, you have little room for a slow season. Commission splits commonly run from 40% to 60%, so check your own before comparing.</p>
+    <p>Commission often comes with things the numbers don't show. A salon may bring you walk-ins, buy the products and handle the front desk. Renting gives you control of your hours, prices and clients, but finding clients becomes your job.</p>
+
+    <h2>What booth rent usually includes</h2>
+    {% include figure.html src="/assets/blog/average-booth-rent/includes" w=1280 h=882 alt="What booth rent usually includes: station and chair, basic furniture, water and electricity, common areas. Ask about backbar, card fees, walk-ins, hours, deposit and keeping your clients" caption="The same weekly price can be a very different deal. Ask these six questions before you sign." %}
+    <p>The same price can mean very different deals. Guides from Vagaro and Booksy say base rent typically covers the station, basic furniture, water, electricity and common areas. Ask about the rest before you sign:</p>
+    <ul>
+      <li><strong>Products:</strong> is backbar included, or do you buy your own color, shampoo and towels?</li>
+      <li><strong>Payments:</strong> can you use your own card reader, and who pays the fees?</li>
+      <li><strong>Clients:</strong> do you get walk-ins, and does the salon take a share of them?</li>
+      <li><strong>Hours:</strong> can you set your own, or are you tied to the salon's schedule?</li>
+      <li><strong>The deal:</strong> what are the deposit, the notice period and the rules for rent increases?</li>
+      <li><strong>Your client list:</strong> what does the agreement say about keeping your clients if you leave?</li>
+    </ul>
+
+    <h2>Costs people forget</h2>
+    <ul>
+      <li><strong>Weeks off.</strong> Rent is usually due while you're on holiday or sick.</li>
+      <li><strong>Self-employment tax.</strong> Booth renters are usually self-employed, so nobody withholds tax for you. The IRS generally allows rent <a href="https://www.irs.gov/publications/p334" rel="nofollow">as a business expense</a> for property you use in your business. Ask a tax professional about your own case.</li>
+      <li><strong>Insurance and licences.</strong> Some states and salons ask for your own liability cover or a booth licence.</li>
+      <li><strong>Your prices.</strong> If rent goes up, your prices may need to follow. The <a href="{{ '/service-price-calculator' | relative_url }}">service price calculator</a> shows your minimum, and these <a href="{{ '/guides/price-increase-message-to-clients/' | relative_url }}">price increase messages</a> help you tell clients.</li>
+    </ul>
+
+    <h2>Where booth rental isn't allowed</h2>
+    <p>Check your state's rules first. <a href="https://www.pacodeandbulletin.gov/Display/pacode?file=/secure/pacode/data/049/chapter7/s7.65.html" rel="nofollow">Pennsylvania's regulation</a> says the rental of booth space within a salon is prohibited. <a href="https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-13-28-2-8" rel="nofollow">New Jersey's regulation</a> also prohibits chair and booth rentals. Bills to change these rules have been introduced, so ask your state board what applies today. This is general information, not legal advice.</p>
+
+    <h2>Tell us what you pay</h2>
+    <p>Public numbers on booth rent are thin. If you rent a chair or suite, <a href="mailto:{{ site.email }}?subject=Booth%20rent%20data&amp;body=City%20and%20state%3A%0AProfession%3A%0ABooth%20or%20suite%3A%0ARent%20per%20week%3A%0AWhat%27s%20included%3A">send us your city, profession, weekly rent and what's included</a>. We'll only publish averages, never your name or your salon's.</p>
+
+    <h2>Questions</h2>
+    {% for item in site.data.booth_rent_faq %}
+    <p><strong>{{ item.q }}</strong><br>{{ item.a }}</p>
+    {% endfor %}
+
+    <h2>Sources</h2>
+    <p class="fine">Checked in November 2026. These are estimates and asking prices from companies in the salon industry, not official statistics.</p>
+    <ul class="fine">
+      <li><a href="https://www.vagaro.com/learn/salon-booth-rental-pricing-cost-guide" rel="nofollow">Vagaro: Salon booth rental pricing guide</a> (December 2025)</li>
+      <li><a href="https://biz.booksy.com/blog/how-much-does-it-cost-to-rent-a-booth-in-a-salon-booksy-ultimate-guide-for-salons-and-barbershops" rel="nofollow">Booksy: How much is barber booth rent per month</a> (May 2026)</li>
+      <li><a href="https://salonrenter.com/barbershop-booth-rentals/" rel="nofollow">SalonRenter: barbershop</a>, <a href="https://salonrenter.com/nail-tech-booth-rentals/" rel="nofollow">nail tech</a>, <a href="https://salonrenter.com/tattoo-artist-booth-rentals/" rel="nofollow">tattoo</a> and <a href="https://salonrenter.com/salon-booth-rental-in-new-york/" rel="nofollow">New York</a> listings</li>
+      <li><a href="https://imagestudios.co/how-much-does-it-cost-to-rent-a-salon-suite/" rel="nofollow">IMAGE Studios: Cost to rent a salon suite in 2026</a></li>
+      <li><a href="https://www.styleseat.com/blog/booth-rent-vs-commission/" rel="nofollow">StyleSeat: Booth rent vs commission</a></li>
+    </ul>
+  </article>
+
+  <aside class="cta-band">
+    <img src="{{ '/assets/icon.jpg' | relative_url }}" alt="Client Book app icon" width="72" height="72">
+    <h2>Your clients, your numbers</h2>
+    <p>Keep client cards, notes and photos on your iPhone, track income against your monthly goal, and back up or export your data whenever you want, free.</p>
+    {% include app-store-button.html ct="t-booth-rent-end" %}
+  </aside>
+
+  {% include related.html %}
+</main>
+
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  function num(id) { var v = parseFloat($(id).value); return isFinite(v) && v >= 0 ? v : 0; }
+  function whole(v) { return (v < 0 ? '−$' : '$') + Math.abs(Math.round(v)).toLocaleString('en-US'); }
+  function calc() {
+    var sales = num('sales'), weeks = Math.min(num('weeks'), 52), ticket = num('ticket');
+    var keep = Math.min(num('keep'), 100) / 100, rent = num('rent'), prod = num('prod');
+    var other = num('other'), card = Math.min(num('card'), 100) / 100;
+    var revenue = sales * weeks;
+    var fixed = rent * 52 + other * 12 + prod * weeks;
+    var onCommission = revenue * keep;
+    var onRent = revenue * (1 - card) - fixed;
+    var diff = onRent - onCommission;
+    var margin = 1 - card - keep;
+    $('oLabel').textContent = diff >= 0 ? 'Booth rent leaves you' : 'Commission leaves you';
+    $('oDiff').textContent = '+' + whole(Math.abs(diff));
+    $('oCom').textContent = whole(onCommission);
+    $('oRent').textContent = whole(onRent);
+    if (margin > 0 && weeks > 0) {
+      var breakEven = fixed / weeks / margin;
+      $('oBreak').textContent = whole(breakEven);
+      $('oClients').textContent = ticket > 0 ? String(Math.ceil(breakEven / ticket)) : '—';
+    } else {
+      $('oBreak').textContent = 'Never';
+      $('oClients').textContent = '—';
+    }
+    $('oShare').textContent = revenue > 0 ? Math.round(rent * 52 / revenue * 100) + '%' : '—';
+  }
+  document.querySelectorAll('#rf input').forEach(function (e) { e.addEventListener('input', calc); });
+  calc();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [{% for item in site.data.booth_rent_faq %}
+    {"@type": "Question", "name": {{ item.q | jsonify }}, "acceptedAnswer": {"@type": "Answer", "text": {{ item.a | jsonify }}}}{% unless forloop.last %},{% endunless %}{% endfor %}
+  ]
+}
+</script>

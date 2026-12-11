@@ -8,6 +8,8 @@
       <div>
         <h4>Product</h4>
         <a href="{{ '/#features' | relative_url }}">Features</a>
+        <a href="{{ '/about' | relative_url }}">About &amp; pricing</a>
+        <a href="{{ '/guides/best-client-book-apps/' | relative_url }}">Compare apps</a>
         {%- if site.app_store_id and site.app_store_id != "" %}
         {%- capture ctk %}{% include ct-key.html %}{% endcapture %}{% assign footer_ct = ctk | append: "-footer" %}
         <a href="{% include app-store-url.html ct=footer_ct %}">Download for iPhone</a>

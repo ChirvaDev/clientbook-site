@@ -566,6 +566,366 @@ def weekly_page(c, size):
     footer(c, W, M, "pdf-appointment-book")
 
 
+def level_boxes(c, x, y, label):
+    """Label + boxes 1–10 to circle the natural level."""
+    c.setFillColor(MUTED)
+    c.setFont("Helvetica", 8)
+    c.drawString(x, y, label)
+    x += c.stringWidth(label, "Helvetica", 8) + 10
+    c.setFont("Helvetica", 8.5)
+    for n in range(1, 11):
+        c.setStrokeColor(LINE)
+        c.setLineWidth(0.7)
+        c.roundRect(x, y - 4, 17, 14, 3, stroke=1, fill=0)
+        c.setFillColor(INK)
+        c.drawCentredString(x + 8.5, y, str(n))
+        x += 21
+
+
+def color_consult_page(c, size):
+    W, H = size
+    M = 40
+    G = 18
+    col = (W - 2 * M - G) / 2
+    title(c, W, H, M, "Hair Color Consultation",
+          "Fill in at the first color appointment. Update it whenever the hair or health history changes.")
+    y = H - M - 70
+
+    y = section(c, M, W, y, "Client details")
+    field(c, M, y, col, "Full name")
+    field(c, M + col + G, y, col, "Phone")
+    y -= 34
+    field(c, M, y, col, "Email")
+    field(c, M + col + G, y, col * 0.48, "Birthday")
+    field(c, M + col * 1.48 + 2 * G, y, col * 0.52 - G, "First visit")
+    y -= 38
+
+    y = section(c, M, W, y, "Hair profile")
+    level_boxes(c, M, y, "Natural level")
+    field(c, M + col + G + 40, y + 2, col - 40, "Grey / white %")
+    y -= 30
+    checks(c, M, y, "Texture", ["Fine", "Medium", "Coarse"])
+    checks(c, M + col + G, y, "Density", ["Low", "Medium", "High"])
+    y -= 24
+    checks(c, M, y, "Porosity", ["Low", "Normal", "High"])
+    checks(c, M + col + G, y, "Condition", ["Healthy", "Dry", "Damaged"])
+    y -= 24
+    checks(c, M, y, "Undertone they love", ["Warm", "Neutral", "Cool"])
+    y -= 38
+
+    y = section(c, M, W, y, "Color & chemical history")
+    checks(c, M, y, "In the last 2 years:", ["Box dye", "Henna", "Bleach", "Keratin", "Relaxer", "Perm"])
+    y -= 26
+    field(c, M, y, W - 2 * M, "Details (what, when, where on the hair)")
+    y -= 34
+    field(c, M, y, W - 2 * M, "Allergies, sensitive scalp, medication or health notes that matter for color")
+    y -= 34
+    field(c, M, y, col * 0.62, "Patch test date")
+    field(c, M + col * 0.62 + G, y, col * 0.75, "Product")
+    field(c, M + col * 1.37 + 2 * G, y, W - 2 * M - col * 1.37 - 2 * G, "Result")
+    y -= 38
+
+    y = section(c, M, W, y, "Color goal")
+    field(c, M, y, col, "Target level & tone")
+    checks(c, M + col + G, y - 14, "Maintenance", ["Low", "Medium", "High"])
+    y -= 34
+    field(c, M, y, W - 2 * M, "What they want (photos shown, words they used)")
+    y -= 34
+    field(c, M, y, W - 2 * M, "What they don't want")
+    y -= 40
+    box(c, M, y, W - 2 * M, 44, "Notes")
+    y -= 76
+
+    c.setFillColor(MUTED)
+    c.setFont("Helvetica-Oblique", 8.5)
+    c.drawString(M, y, "My answers are correct. I understand results depend on my hair's history and condition, and I'll mention any reaction.")
+    y -= 30
+    field(c, M, y, col, "Client signature")
+    field(c, M + col + G, y, col * 0.55, "Date")
+    footer(c, W, M, "pdf-color-form")
+
+
+def color_formula_page(c, size):
+    W, H = size
+    M = 40
+    title(c, W, H, M, "Color Formula Record",
+          "One row per area per visit. Write brand, shades, amounts, developer and time so you can repeat it exactly.")
+    y = H - M - 62
+    col = (W - 2 * M - 18) / 2
+    field(c, M, y, col, "Client name")
+    field(c, M + col + 18, y, col, "Natural level / grey %")
+    y -= 38
+    log_table(c, M, W, y, [("Date", 0.10), ("Area", 0.12), ("Brand & shades + amounts", 0.30),
+                           ("Developer", 0.11), ("Time", 0.08), ("Result / next time", 0.29)], rh=34)
+    footer(c, W, M, "pdf-color-form")
+
+
+def consent_with_photo(c, M, W, y, col, G, lines):
+    """Consent lines + photo permission + signature. Returns y below."""
+    y = section(c, M, W, y, "Client consent")
+    c.setFillColor(MUTED)
+    c.setFont("Helvetica-Oblique", 8.5)
+    for i, line in enumerate(lines):
+        c.drawString(M, y - 12 * i, line)
+    y -= 12 * len(lines) + 16
+    checks(c, M, y, "OK to take before & after photos for my record", ["Yes", "No"])
+    checks(c, M + col + G + 40, y, "OK to share them online", ["Yes", "No"])
+    y -= 34
+    field(c, M, y, col, "Client signature")
+    field(c, M + col + G, y, col * 0.55, "Date")
+    return y - 44
+
+
+# ---------- Lash extensions ----------
+
+def lash_consult_page(c, size):
+    W, H = size
+    M = 40
+    G = 18
+    col = (W - 2 * M - G) / 2
+    title(c, W, H, M, "Lash Extension Consultation & Consent",
+          "Please fill in before your first lash appointment and tell your lash artist if anything changes.")
+    y = H - M - 70
+    y = contact_block(c, M, W, y, col, G, "First visit")
+
+    y = section(c, M, W, y, "Eye & health check")
+    y = note(c, M, y, "Do any of these apply to you now or recently? Tick all that apply.")
+    y = checkgrid(c, M, y, W - 2 * M, 2, [
+        "Eye infection, stye or conjunctivitis",
+        "Eye surgery (e.g. LASIK, cataract) recently",
+        "Very dry, watery or sensitive eyes",
+        "Contact lenses (please remove them)",
+        "Allergy to lash glue, cyanoacrylate or latex",
+        "Allergy or reaction to tape or eye pads",
+        "Eczema, psoriasis or dermatitis near the eyes",
+        "Chemotherapy, alopecia or lash loss",
+        "Thyroid condition or hormone changes",
+        "Pregnant or breastfeeding",
+        "Hard to lie still with eyes closed for 2 hours",
+        "Lash serum, lash lift or tint in the last 6 weeks",
+    ])
+    y -= 10
+    field(c, M, y, W - 2 * M, "Allergies, medication and anything else your lash artist should know")
+    y -= 34
+    checks(c, M, y, "Had extensions before?", ["Yes", "No"])
+    field(c, M + col + G, y + 2, col, "Any reaction or problem last time?")
+    y -= 30
+    field(c, M, y, col * 0.62, "Patch test date")
+    field(c, M + col * 0.62 + G, y, col * 0.75, "Adhesive tested")
+    field(c, M + col * 1.37 + 2 * G, y, W - 2 * M - col * 1.37 - 2 * G, "Result")
+    y -= 40
+
+    y = consent_with_photo(c, M, W, y, col, G, [
+        "My answers are correct. I understand extensions can cause irritation, redness or an allergic reaction, and that my",
+        "natural lashes shed every day. I've been given aftercare advice and will contact my lash artist if anything feels wrong.",
+    ])
+    footer(c, W, M, "pdf-lash-form")
+
+
+def lash_map(c, x, y, w, h):
+    """Simple eye-shaped lash map with inner / mid / outer zones. (x, y) = bottom-left."""
+    c.setStrokeColor(LINE)
+    c.setLineWidth(0.9)
+    p = c.beginPath()
+    p.moveTo(x, y + h * 0.15)
+    p.curveTo(x + w * 0.25, y + h * 1.05, x + w * 0.75, y + h * 1.05, x + w, y + h * 0.35)
+    c.drawPath(p, stroke=1, fill=0)
+    p = c.beginPath()
+    p.moveTo(x, y + h * 0.15)
+    p.curveTo(x + w * 0.3, y - h * 0.15, x + w * 0.7, y - h * 0.1, x + w, y + h * 0.35)
+    c.drawPath(p, stroke=1, fill=0)
+    c.setFont("Helvetica", 7.5)
+    c.setFillColor(MUTED)
+    for i in range(1, 5):
+        xx = x + w * i / 5
+        c.setDash(1, 2)
+        c.line(xx, y + h * 0.2, xx, y + h * 1.25)
+        c.setDash()
+    for i, lab in enumerate(["Inner", "", "Mid", "", "Outer"]):
+        if lab:
+            c.drawCentredString(x + w * (i + 0.5) / 5, y + h * 1.32, lab)
+    for i in range(5):
+        c.setStrokeColor(LINE)
+        c.line(x + w * i / 5 + 6, y - h * 0.32, x + w * (i + 1) / 5 - 6, y - h * 0.32)
+    c.drawString(x, y - h * 0.32 - 11, "Write the length (mm) for each zone under it")
+
+
+def lash_record_page(c, size):
+    W, H = size
+    M = 40
+    G = 18
+    col = (W - 2 * M - G) / 2
+    title(c, W, H, M, "Lash Map & Appointment Record",
+          "Your set at a glance, and a log of every full set and fill.")
+    y = H - M - 62
+    field(c, M, y, col, "Client name")
+    field(c, M + col + G, y, col, "Usual fill interval")
+    y -= 44
+
+    y = section(c, M, W, y, "Lash map")
+    lash_map(c, M + 6, y - 70, col - 12, 52)
+    x2 = M + col + G
+    checks(c, x2, y - 6, "Style", ["Classic", "Hybrid", "Volume"])
+    field(c, x2, y - 30, col * 0.48, "Curl")
+    field(c, x2 + col * 0.52, y - 30, col * 0.48, "Thickness")
+    field(c, x2, y - 64, col * 0.48, "Adhesive")
+    field(c, x2 + col * 0.52, y - 64, col * 0.48, "Eye pads / tape")
+    y -= 118
+
+    y = section(c, M, W, y, "Appointment record")
+    log_table(c, M, W, y + 6, [("Date", 0.10), ("Full set / fill", 0.13), ("Curl · thickness · lengths", 0.27),
+                                ("Adhesive", 0.12), ("Retention", 0.10), ("Notes for next time", 0.28)], rh=32)
+    footer(c, W, M, "pdf-lash-form")
+
+
+# ---------- Waxing ----------
+
+def wax_consult_page(c, size):
+    W, H = size
+    M = 40
+    G = 18
+    col = (W - 2 * M - G) / 2
+    title(c, W, H, M, "Waxing Consultation & Consent",
+          "Please fill in before your first wax and update it if your medication or skin care changes.")
+    y = H - M - 70
+    y = contact_block(c, M, W, y, col, G, "First visit")
+
+    y = section(c, M, W, y, "Skin & health check")
+    y = note(c, M, y, "Do any of these apply to you now or recently? Tick all that apply.")
+    y = checkgrid(c, M, y, W - 2 * M, 2, [
+        "Isotretinoin (Accutane) in the last 12 months",
+        "Retinol, tretinoin or other retinoids",
+        "AHA / BHA peels or exfoliating acids",
+        "Antibiotics or steroid medication",
+        "Blood thinners",
+        "Diabetes or poor circulation",
+        "Varicose veins",
+        "Eczema, psoriasis or very sensitive skin",
+        "Sunburn or tanning in the last 48 hours",
+        "Laser, peel or microdermabrasion recently",
+        "Pregnant",
+        "Reaction to wax before",
+    ])
+    y -= 10
+    field(c, M, y, W - 2 * M, "Allergies (e.g. pine resin / rosin, latex, fragrance), medication and other health notes")
+    y -= 40
+
+    y = section(c, M, W, y, "Areas to wax")
+    y = checkgrid(c, M, y, W - 2 * M, 4, [
+        "Brows", "Lip", "Chin", "Face",
+        "Underarms", "Arms", "Half leg", "Full leg",
+        "Bikini", "Brazilian", "Back", "Chest",
+    ])
+    y -= 30
+
+    y = consent_with_photo(c, M, W, y, col, G, [
+        "My answers are correct. I understand waxing can cause redness, bumps, ingrown hairs or, rarely, skin lifting or bruising,",
+        "and I'll tell my therapist about any new medication or skin treatment. I've been given aftercare advice.",
+    ])
+    footer(c, W, M, "pdf-wax-form")
+
+
+def wax_record_page(c, size):
+    W, H = size
+    M = 40
+    G = 18
+    col = (W - 2 * M - G) / 2
+    title(c, W, H, M, "Waxing Treatment Record",
+          "One row per visit: what you waxed, with what, and how the skin reacted.")
+    y = H - M - 62
+    field(c, M, y, col, "Client name")
+    checks(c, M + col + G, y - 14, "Skin type", ["Normal", "Dry", "Oily", "Sensitive"])
+    y -= 44
+    y = section(c, M, W, y, "Aftercare given (first 24–48 hours)")
+    y = checkgrid(c, M, y, W - 2 * M, 2, [
+        "No hot baths, sauna, steam or gym",
+        "No sun, tanning or self-tan",
+        "No perfumed products or deodorant on the area",
+        "Loose clothing, no touching or scratching",
+        "Gentle exfoliation from day 3 to prevent ingrowns",
+        "Book again in about 4–6 weeks",
+    ])
+    y -= 22
+    y = section(c, M, W, y, "Treatment record")
+    log_table(c, M, W, y + 6, [("Date", 0.10), ("Areas", 0.20), ("Wax (hard / soft)", 0.16),
+                                ("Skin reaction", 0.20), ("Notes for next time", 0.24), ("Next due", 0.10)], rh=32)
+    footer(c, W, M, "pdf-wax-form")
+
+
+# ---------- Lash lift & brow lamination ----------
+
+def lift_consult_page(c, size):
+    W, H = size
+    M = 40
+    G = 18
+    col = (W - 2 * M - G) / 2
+    title(c, W, H, M, "Lash Lift & Brow Lamination Consent",
+          "Please fill in before your treatment. A patch test may be needed first.")
+    y = H - M - 70
+    y = contact_block(c, M, W, y, col, G, "First visit")
+
+    y = section(c, M, W, y, "Today's treatment")
+    y = checkgrid(c, M, y, W - 2 * M, 5, ["Lash lift", "Lash tint", "Brow lamination", "Brow tint", "Brow wax / shape"])
+    y -= 22
+
+    y = section(c, M, W, y, "Eye, skin & health check")
+    y = note(c, M, y, "Do any of these apply to you now or recently? Tick all that apply.")
+    y = checkgrid(c, M, y, W - 2 * M, 2, [
+        "Eye infection, stye or conjunctivitis",
+        "Eye surgery recently",
+        "Contact lenses (please remove them)",
+        "Allergy to hair dye, tint or PPD",
+        "Reaction to a lash lift or perm before",
+        "Retinoids or acids used near the brows",
+        "Isotretinoin (Accutane) in the last 12 months",
+        "Microblading or brow tattoo recently",
+        "Eczema, psoriasis or broken skin on the area",
+        "Chemotherapy or hair loss",
+        "Pregnant or breastfeeding",
+        "Lash extensions on now",
+    ])
+    y -= 10
+    field(c, M, y, W - 2 * M, "Allergies, medication and anything else your artist should know")
+    y -= 34
+    field(c, M, y, col * 0.62, "Patch test date")
+    field(c, M + col * 0.62 + G, y, col * 0.75, "Products tested")
+    field(c, M + col * 1.37 + 2 * G, y, W - 2 * M - col * 1.37 - 2 * G, "Result")
+    y -= 40
+
+    y = consent_with_photo(c, M, W, y, col, G, [
+        "My answers are correct. I understand the lifting solution and tint can cause irritation, redness or an allergic reaction,",
+        "and results depend on my natural lashes and brows. I'll keep the area dry for 24 hours and follow the aftercare advice.",
+    ])
+    footer(c, W, M, "pdf-lift-form")
+
+
+def lift_record_page(c, size):
+    W, H = size
+    M = 40
+    G = 18
+    col = (W - 2 * M - G) / 2
+    title(c, W, H, M, "Lift & Lamination Treatment Record",
+          "Write the products and exact timings, so the next treatment is just as good.")
+    y = H - M - 62
+    field(c, M, y, col, "Client name")
+    checks(c, M + col + G, y - 14, "Natural hair", ["Fine", "Medium", "Coarse"])
+    y -= 44
+    y = section(c, M, W, y, "Aftercare given")
+    y = checkgrid(c, M, y, W - 2 * M, 2, [
+        "Keep dry for 24 hours: no water, steam or sweat",
+        "No makeup, mascara or oils on the area for 24 hours",
+        "Don't rub, sleep face-down or curl the lashes",
+        "Brush brows into shape each morning",
+        "Nourishing serum or oil after 24 hours",
+        "Results usually last 6–8 weeks",
+    ])
+    y -= 22
+    y = section(c, M, W, y, "Treatment record")
+    log_table(c, M, W, y + 6, [("Date", 0.10), ("Treatment", 0.14), ("Rod size", 0.11),
+                                ("Lift / set, min", 0.15), ("Tint shade & time", 0.17), ("Result / next time", 0.33)], rh=32)
+    footer(c, W, M, "pdf-lift-form")
+
+
 DOCS = {
     "client-record-card": dict(
         title="Client Record Card — free printable template",
@@ -587,6 +947,22 @@ DOCS = {
         title="Printable Appointment Book — free undated template",
         subject="Printable appointment book for salons and solo pros: daily page with 30-minute slots and a weekly page",
         pages=[daily_page, weekly_page]),
+    "hair-color-consultation-form": dict(
+        title="Hair Color Consultation Form & Formula Record — free printable template",
+        subject="Hair color client card: hair profile, color history, patch test, goal, consent and a formula record for every visit",
+        pages=[color_consult_page, color_formula_page]),
+    "lash-extension-consultation-form": dict(
+        title="Lash Extension Consultation & Consent Form — free printable template",
+        subject="Eyelash extension consultation and consent form with health check, patch test, lash map and appointment record",
+        pages=[lash_consult_page, lash_record_page]),
+    "waxing-consent-form": dict(
+        title="Waxing Consultation & Consent Form — free printable template",
+        subject="Waxing consultation and consent form with skin and medication check, areas, aftercare and treatment record",
+        pages=[wax_consult_page, wax_record_page]),
+    "lash-lift-brow-lamination-consent-form": dict(
+        title="Lash Lift & Brow Lamination Consent Form — free printable template",
+        subject="Lash lift and brow lamination consultation and consent form with health check, patch test, aftercare and treatment record",
+        pages=[lift_consult_page, lift_record_page]),
 }
 
 
@@ -606,6 +982,7 @@ def make(slug, size, paper):
 
 
 if __name__ == "__main__":
-    for slug in DOCS:
+    import sys
+    for slug in (sys.argv[1:] or DOCS):
         make(slug, letter, "letter")
         make(slug, A4, "a4")

@@ -25,10 +25,28 @@ search_keywords: "guides articles blog tips tools templates free"
   <section class="g-section">
     <h2 class="g-title">Free templates</h2>
     <div class="tool-grid">
-      {%- for t in site.data.templates %}
+      {%- for t in site.data.templates limit: 3 %}
       {% include tool-card.html t=t %}
       {%- endfor %}
     </div>
+    {%- if site.data.templates.size > 3 %}
+    <div class="tool-grid tool-more-grid" id="more-templates" hidden>
+      {%- for t in site.data.templates offset: 3 %}
+      {% include tool-card.html t=t %}
+      {%- endfor %}
+    </div>
+    <p class="tool-toggle"><button type="button" class="btn-ghost" aria-controls="more-templates" aria-expanded="false" data-more="Show all {{ site.data.templates.size }} templates" data-less="Show fewer">Show all {{ site.data.templates.size }} templates</button></p>
+    <script>
+      (function () {
+        var b = document.querySelector('[aria-controls="more-templates"]'), g = document.getElementById('more-templates');
+        b.addEventListener('click', function () {
+          var open = g.hidden; g.hidden = !open;
+          b.setAttribute('aria-expanded', open); b.textContent = open ? b.dataset.less : b.dataset.more;
+          if (!open) b.closest('.g-section').scrollIntoView({ block: 'start' });
+        });
+      })();
+    </script>
+    {%- endif %}
   </section>
 
   <section class="g-section">
@@ -38,7 +56,8 @@ search_keywords: "guides articles blog tips tools templates free"
       {% for post in site.posts %}
       {% assign words = post.content | strip_html | number_of_words %}
       <a class="guide" href="{{ post.url | relative_url }}">
-        {% if post.cover %}<img src="{{ post.image | relative_url }}" alt="" width="1200" height="630" loading="lazy">{% endif %}
+        {% if post.thumb %}<picture class="guide-thumb"><source type="image/webp" srcset="{{ post.thumb | append: '.webp' | relative_url }}"><img src="{{ post.thumb | append: '.jpg' | relative_url }}" alt="" width="1200" height="600" loading="lazy" decoding="async"></picture>
+        {% elsif post.cover %}<img src="{{ post.image | relative_url }}" alt="" width="1200" height="630" loading="lazy">{% endif %}
         <div class="guide-body">
           <h3>{{ post.title }}</h3>
           {% if post.description %}<p>{{ post.description }}</p>{% endif %}

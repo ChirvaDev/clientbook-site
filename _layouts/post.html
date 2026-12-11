@@ -17,7 +17,9 @@ layout: default
       {%- if page.last_modified_at %}Updated <time datetime="{{ page.last_modified_at | date_to_xmlschema }}">{{ page.last_modified_at | date: '%B %-d, %Y' }}</time>
       {%- else %}<time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%B %-d, %Y' }}</time>{% endif -%}
     </p>
-    {%- if page.cover %}
+    {%- if page.thumb %}
+    <picture class="post-cover-photo"><source type="image/webp" srcset="{{ page.thumb | append: '.webp' | relative_url }}"><img class="post-cover" src="{{ page.thumb | append: '.jpg' | relative_url }}" alt="{{ page.thumb_alt | default: page.title | escape }}" width="1200" height="600" fetchpriority="high"></picture>
+    {%- elsif page.cover %}
     <img class="post-cover" src="{{ page.image | relative_url }}" alt="{{ page.title | escape }}" width="1200" height="630" fetchpriority="high">
     {%- endif %}
     {% if mid_at > 0 -%}

@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Appointment Book & Client List for iPhone
+title: "Appointment Book & Client List App for iPhone"
 description: Simple appointment book and client list for iPhone. Book clients, keep notes and photos, track income. For hairstylists, nail and lash artists. No account.
 search_title: "Client Book — home"
 search_type: Page
@@ -12,7 +12,6 @@ search_keywords: "home app iphone appointment book client list features download
   <section class="hero">
     <div class="wrap hero-grid">
       <div class="hero-copy">
-        <p class="eyebrow">For solo service pros ✂️</p>
         <h1>Your clients and schedule, in one simple app.</h1>
         <p class="lead">Book appointments, keep client notes and photos, and see what you earn — all in your pocket. No account, no clutter.</p>
         <div class="hero-cta">
@@ -36,6 +35,25 @@ search_keywords: "home app iphone appointment book client list features download
     </ul>
   </section>
 
+  <!-- WHO IT'S FOR -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Made for people who work with clients.</h2>
+      </div>
+      <ul class="pros">
+        <li><a href="{{ '/hair-color-consultation-form' | relative_url }}"><picture><source type="image/webp" srcset="{{ '/assets/img/pros/hairstylist.webp' | relative_url }}"><img src="{{ '/assets/img/pros/hairstylist.jpg' | relative_url }}" alt="Hairstylist in a bright studio" width="320" height="512" loading="lazy"></picture><span class="pro-cap"><b>Hairstylists</b><small>Color formulas &amp; cut notes</small></span></a></li>
+        <li><div><picture><source type="image/webp" srcset="{{ '/assets/img/pros/barber.webp' | relative_url }}"><img src="{{ '/assets/img/pros/barber.jpg' | relative_url }}" alt="Barber in a bright studio" width="320" height="512" loading="lazy"></picture><span class="pro-cap"><b>Barbers</b><small>Regulars every 2–4 weeks</small></span></div></li>
+        <li><a href="{{ '/nail-consultation-form' | relative_url }}"><picture><source type="image/webp" srcset="{{ '/assets/img/pros/nail.webp' | relative_url }}"><img src="{{ '/assets/img/pros/nail.jpg' | relative_url }}" alt="Nail artist in a bright studio" width="320" height="512" loading="lazy"></picture><span class="pro-cap"><b>Nail artists</b><small>Design photos for every client</small></span></a></li>
+        <li><a href="{{ '/lash-extension-consultation-form' | relative_url }}"><picture><source type="image/webp" srcset="{{ '/assets/img/pros/lash.webp' | relative_url }}"><img src="{{ '/assets/img/pros/lash.jpg' | relative_url }}" alt="Lash artist in a bright studio" width="320" height="512" loading="lazy"></picture><span class="pro-cap"><b>Lash artists</b><small>Lash maps &amp; fill dates</small></span></a></li>
+        <li><a href="{{ '/facial-consultation-form' | relative_url }}"><picture><source type="image/webp" srcset="{{ '/assets/img/pros/esthetician.webp' | relative_url }}"><img src="{{ '/assets/img/pros/esthetician.jpg' | relative_url }}" alt="Esthetician in a bright studio" width="320" height="512" loading="lazy"></picture><span class="pro-cap"><b>Estheticians</b><small>Skin notes &amp; treatment history</small></span></a></li>
+        <li><a href="{{ '/massage-intake-form' | relative_url }}"><picture><source type="image/webp" srcset="{{ '/assets/img/pros/massage.webp' | relative_url }}"><img src="{{ '/assets/img/pros/massage.jpg' | relative_url }}" alt="Therapist in a bright studio" width="320" height="512" loading="lazy"></picture><span class="pro-cap"><b>Therapists</b><small>Pressure, focus areas &amp; notes</small></span></a></li>
+        <li><div><picture><source type="image/webp" srcset="{{ '/assets/img/pros/makeup.webp' | relative_url }}"><img src="{{ '/assets/img/pros/makeup.jpg' | relative_url }}" alt="Makeup artist in a bright studio" width="320" height="512" loading="lazy"></picture><span class="pro-cap"><b>Makeup artists</b><small>Event dates &amp; looks</small></span></div></li>
+      </ul>
+      <p class="pros-also">Also works for tattoo artists, personal trainers, tutors and freelancers.</p>
+    </div>
+  </section>
+
   <!-- HOW IT WORKS -->
   <section class="section" id="how">
     <div class="wrap">
@@ -43,10 +61,34 @@ search_keywords: "home app iphone appointment book client list features download
         <h2>Simpler than your paper book.</h2>
         <p>Set up in a minute. No training, no manual.</p>
       </div>
-      <ol class="steps">
-        <li><span class="step-num">01</span><h3>Add your clients</h3><p>Type them in, pick from your contacts, or import a CSV.</p></li>
-        <li><span class="step-num">02</span><h3>Book appointments</h3><p>Choose a client, a service and a time. Done in seconds.</p></li>
-        <li><span class="step-num">03</span><h3>See what you earn</h3><p>Income, expenses and profit add up automatically.</p></li>
+      <ol class="steps has-ui">
+        <li>
+          <div class="step-ui" aria-hidden="true">
+            <div class="ui-list">
+              <div class="ui-row"><picture><source type="image/webp" srcset="{{ '/assets/img/pros/hairstylist-av.webp' | relative_url }}"><img src="{{ '/assets/img/pros/hairstylist-av.jpg' | relative_url }}" alt="" width="48" height="48" loading="lazy"></picture><span><b>Olivia Bennett</b><small>VIP · Color</small></span><em class="ui-plus">+</em></div>
+            </div>
+          </div>
+          <h3>Add your clients</h3><p>Type them in, pick from your contacts, or import a CSV.</p>
+        </li>
+        <li>
+          <div class="step-ui" aria-hidden="true">
+            <div class="ui-appt">
+              <div class="ui-time"><b>9:00</b><small>AM</small></div>
+              <div class="ui-appt-body"><b>Emma Wilson</b><small>Cut &amp; Style</small><span class="ui-total">$85</span></div>
+            </div>
+          </div>
+          <h3>Book appointments</h3><p>Choose a client, a service and a time. Done in seconds.</p>
+        </li>
+        <li>
+          <div class="step-ui" aria-hidden="true">
+            <div class="ui-goal">
+              <small>Monthly profit goal</small>
+              <b>$4,465 <span>of $6,000</span></b>
+              <div class="ui-progress"><i></i></div>
+            </div>
+          </div>
+          <h3>See what you earn</h3><p>Income, expenses and profit add up automatically.</p>
+        </li>
       </ol>
     </div>
   </section>
@@ -56,7 +98,6 @@ search_keywords: "home app iphone appointment book client list features download
     <div class="wrap">
       <div class="feature-row">
         <div class="feature-copy">
-          <p class="eyebrow">💰 Income & expenses</p>
           <h2>Know what you really make.</h2>
           <p>Revenue from appointments, your costs and your profit — with a monthly goal to keep you motivated. In your own currency.</p>
         </div>
@@ -65,7 +106,6 @@ search_keywords: "home app iphone appointment book client list features download
 
       <div class="feature-row reverse">
         <div class="feature-copy">
-          <p class="eyebrow">👤 Client cards</p>
           <h2>Remember every client's details.</h2>
           <p>Contacts, notes, tags, visit history and a photo gallery with captions — perfect for color formulas, nail designs or reference shots.</p>
         </div>
@@ -74,7 +114,6 @@ search_keywords: "home app iphone appointment book client list features download
 
       <div class="feature-row">
         <div class="feature-copy">
-          <p class="eyebrow">📅 Appointments</p>
           <h2>Your whole day at a glance.</h2>
           <p>Day, list and month views show exactly who's coming and when. Add a booking in a few taps — Client Book warns you about double bookings.</p>
         </div>
@@ -87,38 +126,19 @@ search_keywords: "home app iphone appointment book client list features download
   <section class="section" id="free">
     <div class="wrap">
       <div class="section-head">
-        <h2>Free templates &amp; tools 🎁</h2>
+        <h2>Free templates &amp; tools</h2>
         <p>Printable appointment book, client forms and a price calculator. No sign-up, no email.</p>
       </div>
       <div class="tool-grid">
-        {%- comment -%}4 templates + tools + "all" card = a full 3×2 grid{%- endcomment -%}
-        {%- for t in site.data.templates limit: 4 %}
+        {%- comment -%}Row 1: 3 templates (page previews), row 2: the 3 tools. "See all" link sits under the grid.{%- endcomment -%}
+        {%- for t in site.data.templates limit: 3 %}
         {% include tool-card.html t=t %}
         {%- endfor %}
         {%- for t in site.data.tools %}
         {% include tool-card.html t=t %}
         {%- endfor %}
-        <a class="tool tool-all" href="{{ '/guides/' | relative_url }}">
-          <span class="tool-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6.5h16M4 12h16M4 17.5h10"/></svg></span>
-          <h3>All guides &amp; templates</h3>
-          <p>Birthday messages, price increase templates and more practical help for solo pros.</p>
-          <span class="tool-go">See all →</span>
-        </a>
       </div>
-    </div>
-  </section>
-
-  <!-- WHO IT'S FOR -->
-  <section class="section">
-    <div class="wrap">
-      <div class="section-head">
-        <h2>Made for people who work with clients.</h2>
-      </div>
-      <ul class="chips">
-        <li>💇 Hairstylists</li><li>💈 Barbers</li><li>💅 Nail artists</li><li>👁️ Lash artists</li>
-        <li>💄 Makeup artists</li><li>🧖 Estheticians</li><li>🖋️ Tattoo artists</li><li>💆 Massage therapists</li>
-        <li>🧑‍💼 Freelancers</li>
-      </ul>
+      <p class="tool-more"><a href="{{ '/guides/' | relative_url }}">See all templates, tools &amp; guides →</a></p>
     </div>
   </section>
 
