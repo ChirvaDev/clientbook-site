@@ -1,7 +1,7 @@
 ---
-title: "Salon No-Show Policy: Templates, Fees and Wording That Work"
-description: "How to write a no-show and cancellation policy for your salon or chair: notice, fees, deposits, plus copy-paste wording for your booking page and texts."
-search_keywords: "no show policy salon hair nails lashes cancellation late cancel fee deposit template wording text message client"
+title: "Salon Cancellation & No-Show Policy: Free Templates & Wording"
+description: "Free salon cancellation and no-show policy templates for hair, nail and lash pros: notice, fees, deposits, refunds, plus copy-paste wording for your booking page."
+search_keywords: "cancellation policy template refund policy nail tech lash artist hairdresser no show policy salon hair nails lashes cancellation late cancel fee deposit template wording text message client"
 topic: clients
 image: /assets/blog/salon-no-show-policy/cover.jpg
 cover: true
@@ -47,7 +47,7 @@ You can add one line about emergencies ("Real emergencies happen — just let me
 
 Start gentle if you've never had a policy, then tighten it if no-shows continue. It's easier to add a deposit later than to win back clients who felt surprised.
 
-## Copy-paste policy wording
+## Salon cancellation policy template (copy & paste)
 
 **Short version** — for your Instagram bio, booking link or the bottom of a text:
 
@@ -66,6 +66,22 @@ Start gentle if you've never had a policy, then tighten it if no-shows continue.
 > - New clients and appointments over 2 hours need a **[$30 / 25%] deposit**, which goes toward your service.
 >
 > Emergencies happen — just let me know as soon as you can. Thank you for respecting my time!
+
+**Nail tech version** — swap in the full price of a set:
+
+> Please give 24 hours' notice to cancel or move your appointment. Late cancellations are charged 50% of your service, no-shows the full price. Sets and full redesigns need a [$20] deposit to book, which comes off your total. Running more than 10 minutes late may mean a simpler design so the next client isn't kept waiting.
+
+**Lash artist version** — fills depend on timing, so say so:
+
+> Please give 48 hours' notice to cancel or reschedule full sets and 24 hours for fills. Late cancellations are charged 50%, no-shows 100%. Fills must be within 3 weeks of your last set and keep at least 40% of your lashes — otherwise it's booked as a new set. Please arrive with clean lashes and no eye makeup.
+
+### Refunds are a separate policy
+
+Clients often mix up cancellations and refunds. A **salon refund policy** covers services that already happened. Most solo pros don't refund services, but offer a free fix if the client gets in touch within a few days:
+
+> Services can't be refunded, but your happiness matters to me. If something isn't right, message me within [3 days] for colour or nails, [48 hours] for lashes, and I'll fix it free of charge. Products can be returned unopened within 14 days.
+
+Put both policies in the same place, so clients see them when they book.
 
 ## Text templates for every step
 
