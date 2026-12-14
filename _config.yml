@@ -3,6 +3,7 @@ title: Client Book
 tagline: Appointments & Clients
 description: Client Book is a simple appointment book and client list for beauty pros, stylists and freelancers. Schedule bookings, keep client notes and track your income.
 lang: en
+locale: en_US
 
 url: "https://myclientbook.app"
 baseurl: ""
