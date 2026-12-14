@@ -1,0 +1,18 @@
+{%- comment -%}Support page for es/pt/fr/de; strings in _data/i18n.yml (<lang>.support). English lives in support.html.{%- endcomment -%}
+{%- assign s = site.data.i18n[page.lang].support -%}{%- assign pv = site.data.i18n[page.lang].prefix | append: '/privacy.html' | relative_url -%}
+<main class="wrap doc">
+  <h1>{{ s.title }}</h1>
+  <p class="updated">{{ s.reply }}</p>
+  <div class="card">
+    <p>{{ s.email }} <a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+  </div>
+  <ul>
+    <li><a href="mailto:{{ site.email }}?subject=Support%20Request">{{ s.contact }}</a></li>
+    <li><a href="mailto:{{ site.email }}?subject=Bug%20Report">{{ s.bug }}</a></li>
+    <li><a href="mailto:{{ site.email }}?subject=Feature%20Request">{{ s.feature }}</a></li>
+  </ul>
+  <h2>{{ s.faq_h }}</h2>
+  <p><strong>{{ s.q1 }}</strong><br>{{ s.a1 | replace: 'PRIVACY_URL', pv }}</p>
+  <p><strong>{{ s.q2 }}</strong><br>{{ s.a2 }}</p>
+  <p><strong>{{ s.q3 }}</strong><br>{{ s.a3 }}</p>
+</main>

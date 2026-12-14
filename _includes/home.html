@@ -1,0 +1,192 @@
+{%- comment -%}Home page body for every language. The page sets lang (en/es/pt/fr/de); strings come from _data/i18n.yml.{%- endcomment -%}
+{%- assign L = page.lang | default: "en" -%}{%- assign t = site.data.i18n[L] -%}
+{%- if L == "en" -%}{%- assign ct_hero = "home-hero" -%}{%- assign ct_cta = "home-cta" -%}{%- else -%}{%- assign ct_hero = L | append: "-home-hero" -%}{%- assign ct_cta = L | append: "-home-cta" -%}{%- endif -%}
+<main class="home">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <h1>{{ t.home.h1_a }} <span class="grad">{{ t.home.h1_b }}</span></h1>
+        <p class="lead">{{ t.home.lead }}</p>
+        <div class="hero-cta">
+          {% include app-store-button.html ct=ct_hero %}
+          {%- if t.app_note %}<p class="fine app-note">{{ t.app_note }}</p>{% endif %}
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-stage">
+          <picture class="phone-img"><source type="image/webp" srcset="{{ '/assets/mockups/hero-v2.webp' | relative_url }}"><img src="{{ '/assets/mockups/hero-v2.png' | relative_url }}" alt="{{ t.home.hero_alt }}" width="600" height="1295" loading="eager" fetchpriority="high"></picture>
+          <picture class="hero-paper" aria-hidden="true">
+            <source media="(prefers-color-scheme: dark)" type="image/webp" srcset="{{ '/assets/img/hero-paper-dark.webp' | relative_url }}">
+            <source type="image/webp" srcset="{{ '/assets/img/hero-paper-light.webp' | relative_url }}">
+            <img src="{{ '/assets/img/hero-paper-light.png' | relative_url }}" alt="" width="800" height="1016">
+          </picture>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHO IT'S FOR -->
+  <section class="section reveal">
+    <div class="wrap">
+      <div class="who">
+        <div class="who-art" aria-hidden="true">
+          <div class="who-cards">
+            <figure class="who-card">
+              <picture><source type="image/webp" srcset="{{ '/assets/img/pros/hairstylist-card.webp' | relative_url }}"><img src="{{ '/assets/img/pros/hairstylist-card.jpg' | relative_url }}" alt="" width="480" height="600" loading="lazy"></picture>
+              <span class="who-note"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h10l4 4v12H5z M14 4v5h5 M8 13h8 M8 17h5"/></svg>{{ t.home.note_formula }}</span>
+              <figcaption>{{ t.home.pro_hair }}</figcaption>
+            </figure>
+            <figure class="who-card">
+              <picture><source type="image/webp" srcset="{{ '/assets/img/pros/barber-card.webp' | relative_url }}"><img src="{{ '/assets/img/pros/barber-card.jpg' | relative_url }}" alt="" width="480" height="600" loading="lazy"></picture>
+              <span class="who-note"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 2l3 3-3 3 M4 11V9a4 4 0 0 1 4-4h12 M7 22l-3-3 3-3 M20 13v2a4 4 0 0 1-4 4H4"/></svg>{{ t.home.note_repeat }}</span>
+              <figcaption>{{ t.home.pro_barber }}</figcaption>
+            </figure>
+            <figure class="who-card">
+              <picture><source type="image/webp" srcset="{{ '/assets/img/pros/nail-card.webp' | relative_url }}"><img src="{{ '/assets/img/pros/nail-card.jpg' | relative_url }}" alt="" width="480" height="600" loading="lazy"></picture>
+              <span class="who-note"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h3l2-3h6l2 3h3v13H4z"/><circle cx="12" cy="13" r="3.5"/></svg>{{ t.home.note_photos }}</span>
+              <figcaption>{{ t.home.pro_nail }}</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="who-copy">
+          <h2>{{ t.home.who_h2 }}</h2>
+          <p>{{ t.home.who_p }}</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="section reveal" id="features">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>{{ t.home.simpler_a }} <span class="scribble">{{ t.home.simpler_b }}<svg viewBox="0 0 300 20" preserveAspectRatio="none" aria-hidden="true"><path d="M4 14 C 60 4, 120 18, 180 9 S 270 6, 296 12"/></svg></span></h2>
+        <p>{{ t.home.simpler_p }}</p>
+      </div>
+      <ol class="steps has-phone">
+        <li>
+          <div class="step-phone">{% include phone.html framed="client" alt=t.home.s1_alt %}</div>
+          <h3>{{ t.home.s1_h }}</h3><p>{{ t.home.s1_p }}</p>
+        </li>
+        <li>
+          <div class="step-phone">{% include phone.html framed="new-appointment" alt=t.home.s2_alt %}</div>
+          <h3>{{ t.home.s2_h }}</h3><p>{{ t.home.s2_p }}</p>
+        </li>
+        <li>
+          <div class="step-phone">{% include phone.html framed="income" alt=t.home.s3_alt %}</div>
+          <h3>{{ t.home.s3_h }}</h3><p>{{ t.home.s3_p }}</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- FREE TOOLS & TEMPLATES -->
+  <section class="section" id="free">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>{{ t.home.free_h }}</h2>
+        <p>{{ t.home.free_p }}</p>
+      </div>
+      <div class="tool-grid">
+        {%- comment -%}Row 1: the 3 tools (photo cards), row 2: 3 templates (page previews). "See all" link sits under the grid.{%- endcomment -%}
+        {%- for t in site.data.tools %}
+        {% include tool-card.html t=t %}
+        {%- endfor %}
+        {%- for t in site.data.templates limit: 3 %}
+        {% include tool-card.html t=t %}
+        {%- endfor %}
+      </div>
+      <p class="tool-more"><a href="{{ '/guides/' | relative_url }}">{{ t.home.free_all }}</a></p>
+    </div>
+  </section>
+
+  <!-- PRIVACY / TRUST -->
+  <section class="section reveal">
+    <div class="wrap">
+      <div class="trust solo">
+        <div class="trust-copy">
+          <div class="lock-orb" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26"><rect x="5" y="11" width="14" height="10" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></div>
+          <p class="eyebrow">{{ t.home.priv_eyebrow }}</p>
+          <h2>{{ t.home.priv_h }}</h2>
+          <p>{{ t.home.priv_p }}</p>
+          <a class="link-arrow" href="{{ t.prefix | append: '/privacy.html' | relative_url }}">{{ t.home.priv_link }}</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="wrap narrow">
+      <div class="section-head"><h2>{{ t.home.faq_h }}</h2></div>
+      <div class="faq">
+        {% for item in t.faq %}
+        <details>
+          <summary>{{ item.q }}</summary>
+          <p>{{ item.a }}</p>
+        </details>
+        {% endfor %}
+      </div>
+      <p class="faq-more">{{ t.home.faq_more }} <a href="{{ t.prefix | append: '/support.html' | relative_url }}">{{ t.home.faq_contact }}</a></p>
+    </div>
+  </section>
+
+  {% if site.posts.size > 0 and L == "en" %}
+  <!-- BLOG -->
+  <section class="section">
+    <div class="wrap narrow">
+      <div class="section-head"><h2>From the guides</h2></div>
+      {% include post-list.html limit=3 %}
+      <p class="faq-more"><a href="{{ '/guides/' | relative_url }}">All guides &amp; templates →</a></p>
+    </div>
+  </section>
+  {% endif %}
+
+  <!-- FINAL CTA -->
+  <section class="section reveal">
+    <div class="wrap">
+      <div class="cta-band">
+        <div class="cta-icon"><img src="{{ '/assets/icon.jpg' | relative_url }}" alt="{{ t.home.icon_alt }}" width="88" height="88"></div>
+        <h2>{{ t.home.cta_h }}</h2>
+        <p>{{ t.home.cta_p }}</p>
+        {% include app-store-button.html ct=ct_cta qr="qr-cta" %}
+      </div>
+    </div>
+  </section>
+
+</main>
+<script>
+(function () {
+  var els = document.querySelectorAll('.reveal');
+  if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  document.documentElement.classList.add('js-reveal');
+  var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); } }); }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+  els.forEach(function (el) { io.observe(el); });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [{% for item in t.faq %}
+    {"@type": "Question", "name": {{ item.q | jsonify }}, "acceptedAnswer": {"@type": "Answer", "text": {{ item.a | jsonify }}}}{% unless forloop.last %},{% endunless %}{% endfor %}
+  ]
+}
+</script>
+{%- if site.app_store_id and site.app_store_id != "" %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Client Book",
+  "operatingSystem": "iOS",
+  "applicationCategory": "BusinessApplication",
+  "url": "{{ site.url }}",
+  "downloadUrl": "https://apps.apple.com/app/id{{ site.app_store_id }}",
+  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
+}
+</script>
+{%- endif %}

@@ -1,0 +1,385 @@
+# Site strings per language. Used by the localized pages (home, support, privacy) and by the
+# header/footer on those pages. Guides, templates and calculators stay English-only for now.
+# Keys: en is the source; es/pt/fr/de must keep the same keys.
+# prefix = URL folder of the language ("" for English). html = <html lang>. locale = og:locale.
+
+en:
+  name: English
+  short: EN
+  html: en
+  locale: en_US
+  prefix: ""
+  nav: { features: Features, guides: "Guides & templates", support: Support, privacy: Privacy Policy, terms: Terms of Use, download: Download, search: Search the site, menu: Menu, language: Language }
+  store: { button: Download on the App Store, scan: "Or scan with your<br>iPhone camera", soon: Coming soon to the App Store, qr_alt: "QR code: download Client Book from the App Store" }
+  footer: { tagline: A simple appointment book and client list for solo service pros., product: Product, about: "About & pricing", compare: Compare apps, iphone: Download for iPhone, help: Help, faq: FAQ, contact: Contact, legal: Legal, made_for: Made for people who work with clients. }
+  home:
+    title: "Appointment Book & Client List App for iPhone"
+    description: "Simple appointment book and client list for iPhone. Book clients, keep notes and photos, track income. For hairstylists, nail and lash artists. No account."
+    h1_a: "Your clients and schedule, in"
+    h1_b: "one simple app."
+    lead: "Book appointments, keep client notes and photos, and see what you earn — all in your pocket. No account, no clutter."
+    hero_alt: "Client Book Appointments screen: a day of bookings with times, services, totals and status"
+    who_h2: "Made for people who work with clients."
+    who_p: "Every client card keeps what your craft needs — the things you'd otherwise scribble in a paper book."
+    pro_hair: Hairstylist
+    pro_barber: Barber
+    pro_nail: Nail artist
+    note_formula: "Formula: 7N + 8.1"
+    note_repeat: Every 4 weeks
+    note_photos: 3 design photos
+    simpler_a: "Simpler than your"
+    simpler_b: "paper book."
+    simpler_p: "Set up in a minute. No training, no manual."
+    s1_h: Add your clients
+    s1_p: "Contacts, notes, tags, visit history and photos with captions. Type them in, pick from your contacts, or import a CSV."
+    s1_alt: "Client card in Client Book: photo, tags, total revenue, next appointment and contact details"
+    s2_h: Book appointments
+    s2_p: "Choose a client, a service and a time — done in seconds. Day, list and month views, with a warning about double bookings."
+    s2_alt: "New appointment screen in Client Book: client, service, date and time, reminder message"
+    s3_h: See what you earn
+    s3_p: "Revenue, costs and profit add up automatically, with a monthly goal to keep you going. In your own currency."
+    s3_alt: "Client Book Overview: monthly profit goal, revenue, expenses, profit, appointments and clients"
+    free_h: "Free templates & tools"
+    free_p: "Printable appointment book, client forms and a price calculator. No sign-up, no email."
+    free_all: "See all templates, tools & guides →"
+    priv_eyebrow: Private by design
+    priv_h: Your data always leaves with you.
+    priv_p: "No account, no cloud lock-in. Your client list lives on your iPhone, and you can export a full backup or a CSV whenever you want. Nobody can hold your clients hostage."
+    priv_link: "Read our Privacy Policy →"
+    faq_h: Questions? Answers.
+    faq_more: Still have a question?
+    faq_contact: Contact support
+    guides_h: From the guides
+    guides_all: "All guides & templates →"
+    cta_h: Ready to ditch the paper book?
+    cta_p: Get Client Book on your iPhone and set up in a minute.
+    icon_alt: Client Book app icon
+  faq:
+    - q: Where is my data stored?
+      a: "On your iPhone only. Client Book has no accounts and no servers that store your clients or appointments. We can't see your data — and neither can anyone else."
+    - q: Do I need to create an account?
+      a: "No. Download the app and start adding clients right away. No sign-up, no email, no password."
+    - q: Can I import my existing clients?
+      a: "Yes. Add clients straight from your iPhone contacts, or import a CSV file from a spreadsheet or another app."
+    - q: How do I move my data to a new phone?
+      a: "Go to Settings → Data & Backup → Export Backup and save the file. On the new phone, open the same screen and tap Restore from Backup. Your data always leaves with you."
+    - q: Who is Client Book for?
+      a: "Solo service pros who book their own clients — hairstylists, barbers, nail, lash and makeup artists, estheticians, tattoo artists, massage therapists and other freelancers."
+    - q: Is there an Android version?
+      a: "Not yet. Client Book is available for iPhone."
+
+es:
+  name: Español
+  short: ES
+  html: es
+  locale: es_ES
+  prefix: /es
+  app_note: "La app está en inglés por ahora. La página del App Store está en español."
+  nav: { features: Funciones, guides: "Guías y plantillas", support: Soporte, privacy: Política de privacidad, terms: Términos de uso, download: Descargar, search: Buscar en el sitio, menu: Menú, language: Idioma }
+  store: { button: Descargar en el App Store, scan: "O escanea con la<br>cámara del iPhone", soon: Próximamente en el App Store, qr_alt: "Código QR: descarga Client Book en el App Store" }
+  footer: { tagline: Una agenda de citas y lista de clientes sencilla para profesionales independientes., product: Producto, about: "Sobre la app y precios", compare: Comparar apps, iphone: Descargar para iPhone, help: Ayuda, faq: Preguntas frecuentes, contact: Contacto, legal: Legal, made_for: Hecha para quienes trabajan con clientes. }
+  home:
+    title: "Agenda de citas y lista de clientes para iPhone"
+    description: "Agenda de citas y lista de clientes sencilla para iPhone. Reserva citas, guarda notas y fotos de tus clientes y controla tus ingresos. Sin cuenta."
+    h1_a: "Tus clientes y tu agenda, en"
+    h1_b: "una sola app sencilla."
+    lead: "Reserva citas, guarda notas y fotos de tus clientes y mira cuánto ganas, todo desde tu bolsillo. Sin cuenta y sin complicaciones."
+    hero_alt: "Pantalla de citas de Client Book: un día de reservas con horas, servicios, importes y estado"
+    who_h2: "Hecha para quienes trabajan con clientes."
+    who_p: "Cada ficha de cliente guarda lo que tu oficio necesita: todo lo que antes anotabas en una agenda de papel."
+    pro_hair: Estilista
+    pro_barber: Barbero
+    pro_nail: Manicurista
+    note_formula: "Fórmula: 7N + 8.1"
+    note_repeat: Cada 4 semanas
+    note_photos: 3 fotos de diseños
+    simpler_a: "Más fácil que tu"
+    simpler_b: "agenda de papel."
+    simpler_p: "Lista en un minuto. Sin cursos ni manuales."
+    s1_h: Añade a tus clientes
+    s1_p: "Contactos, notas, etiquetas, historial de visitas y fotos con descripción. Escríbelos, elígelos de tus contactos o importa un CSV."
+    s1_alt: "Ficha de cliente en Client Book: foto, etiquetas, ingresos totales, próxima cita y datos de contacto"
+    s2_h: Reserva citas
+    s2_p: "Elige cliente, servicio y hora, y listo en segundos. Vistas por día, lista y mes, con aviso si dos citas se solapan."
+    s2_alt: "Pantalla de nueva cita en Client Book: cliente, servicio, fecha y hora, mensaje de recordatorio"
+    s3_h: Mira cuánto ganas
+    s3_p: "Ingresos, gastos y beneficio se calculan solos, con una meta mensual que te motiva. En tu propia moneda."
+    s3_alt: "Resumen de Client Book: meta mensual, ingresos, gastos, beneficio, citas y clientes"
+    free_h: "Plantillas y herramientas gratis"
+    free_p: "Agenda imprimible, fichas de clientes y calculadoras. Sin registro y sin email. (En inglés.)"
+    free_all: "Ver todas las plantillas y guías →"
+    priv_eyebrow: Privada por diseño
+    priv_h: Tus datos siempre van contigo.
+    priv_p: "Sin cuenta y sin depender de la nube. Tu lista de clientes vive en tu iPhone y puedes exportar una copia completa o un CSV cuando quieras. Nadie puede quedarse con tus clientes."
+    priv_link: "Lee nuestra política de privacidad →"
+    faq_h: Preguntas frecuentes
+    faq_more: ¿Tienes otra pregunta?
+    faq_contact: Escríbenos
+    cta_h: ¿Te despides de la agenda de papel?
+    cta_p: Descarga Client Book en tu iPhone y empieza en un minuto.
+    icon_alt: Icono de la app Client Book
+  faq:
+    - q: ¿Dónde se guardan mis datos?
+      a: "Solo en tu iPhone. Client Book no tiene cuentas ni servidores que guarden tus clientes o citas. Nosotros no podemos ver tus datos, y nadie más tampoco."
+    - q: ¿Necesito crear una cuenta?
+      a: "No. Descarga la app y empieza a añadir clientes de inmediato. Sin registro, sin email y sin contraseña."
+    - q: ¿Puedo importar mis clientes actuales?
+      a: "Sí. Añade clientes directamente desde los contactos del iPhone o importa un archivo CSV de una hoja de cálculo o de otra app."
+    - q: ¿Cómo paso mis datos a un iPhone nuevo?
+      a: "Ve a Settings → Data & Backup → Export Backup y guarda el archivo. En el iPhone nuevo, abre la misma pantalla y toca Restore from Backup. (La app está en inglés.)"
+    - q: ¿Para quién es Client Book?
+      a: "Para profesionales que gestionan sus propias citas: estilistas, barberos, manicuristas, artistas de pestañas y maquillaje, esteticistas, tatuadores, masajistas y otros autónomos."
+    - q: ¿Hay versión para Android?
+      a: "Todavía no. Client Book está disponible para iPhone."
+  support:
+    title: Soporte
+    description: "Obtén ayuda con Client Book, informa de un error o sugiere una función."
+    reply: Normalmente respondemos en 1–2 días laborables. Puedes escribirnos en español.
+    email: Escríbenos a
+    contact: Contactar con soporte
+    bug: Informar de un error
+    feature: Sugerir una función
+    faq_h: Preguntas frecuentes
+    q1: ¿Dónde se guardan mis datos?
+    a1: "Solo en tu dispositivo. No tenemos servidores que guarden tus clientes o citas. Consulta la <a href=\"PRIVACY_URL\">política de privacidad</a>."
+    q2: ¿Cómo paso mis clientes a un teléfono nuevo?
+    a2: "Ve a Settings → Data &amp; Backup → Export Backup y guarda el archivo. En el teléfono nuevo, abre la misma pantalla y toca Restore from Backup."
+    q3: ¿Cómo cancelo una suscripción?
+    a3: "Abre Ajustes de iOS → tu nombre → Suscripciones → Client Book."
+
+pt:
+  name: Português
+  short: PT
+  html: pt-BR
+  locale: pt_BR
+  prefix: /pt
+  app_note: "O app está em inglês por enquanto. A página na App Store está em português."
+  nav: { features: Recursos, guides: "Guias e modelos", support: Suporte, privacy: Política de Privacidade, terms: Termos de Uso, download: Baixar, search: Buscar no site, menu: Menu, language: Idioma }
+  store: { button: Baixar na App Store, scan: "Ou escaneie com a<br>câmera do iPhone", soon: Em breve na App Store, qr_alt: "QR code: baixe o Client Book na App Store" }
+  footer: { tagline: Uma agenda de horários e lista de clientes simples para profissionais autônomos., product: Produto, about: "Sobre o app e preços", compare: Comparar apps, iphone: Baixar para iPhone, help: Ajuda, faq: Perguntas frequentes, contact: Contato, legal: Legal, made_for: Feito para quem trabalha com clientes. }
+  home:
+    title: "Agenda de horários e lista de clientes para iPhone"
+    description: "Agenda de horários e lista de clientes simples para iPhone. Marque horários, guarde anotações e fotos dos clientes e acompanhe seus ganhos. Sem conta."
+    h1_a: "Seus clientes e sua agenda, em"
+    h1_b: "um app simples."
+    lead: "Marque horários, guarde anotações e fotos dos clientes e veja quanto você ganha — tudo no seu bolso. Sem conta e sem complicação."
+    hero_alt: "Tela de agendamentos do Client Book: um dia de horários com serviços, valores e status"
+    who_h2: "Feito para quem trabalha com clientes."
+    who_p: "Cada ficha de cliente guarda o que o seu trabalho precisa — tudo o que você anotaria numa agenda de papel."
+    pro_hair: Cabeleireira
+    pro_barber: Barbeiro
+    pro_nail: Manicure
+    note_formula: "Fórmula: 7N + 8.1"
+    note_repeat: A cada 4 semanas
+    note_photos: 3 fotos de unhas
+    simpler_a: "Mais fácil que sua"
+    simpler_b: "agenda de papel."
+    simpler_p: "Pronto em um minuto. Sem treinamento, sem manual."
+    s1_h: Cadastre seus clientes
+    s1_p: "Contatos, anotações, etiquetas, histórico de atendimentos e fotos com legenda. Digite, importe dos contatos do iPhone ou de um arquivo CSV."
+    s1_alt: "Ficha de cliente no Client Book: foto, etiquetas, faturamento total, próximo horário e contatos"
+    s2_h: Marque horários
+    s2_p: "Escolha o cliente, o serviço e o horário — pronto em segundos. Visualização por dia, lista e mês, com aviso de horário duplicado."
+    s2_alt: "Tela de novo agendamento no Client Book: cliente, serviço, data e hora, mensagem de lembrete"
+    s3_h: Veja quanto você ganha
+    s3_p: "Faturamento, despesas e lucro são somados automaticamente, com uma meta mensal para te motivar. Na sua moeda."
+    s3_alt: "Visão geral do Client Book: meta mensal, faturamento, despesas, lucro, atendimentos e clientes"
+    free_h: "Modelos e ferramentas grátis"
+    free_p: "Agenda para imprimir, fichas de cliente e calculadoras. Sem cadastro, sem e-mail. (Em inglês.)"
+    free_all: "Ver todos os modelos e guias →"
+    priv_eyebrow: Privacidade em primeiro lugar
+    priv_h: Seus dados são sempre seus.
+    priv_p: "Sem conta e sem ficar preso à nuvem. Sua lista de clientes fica no seu iPhone, e você pode exportar um backup completo ou um CSV quando quiser. Ninguém fica com as seus clientes."
+    priv_link: "Leia nossa Política de Privacidade →"
+    faq_h: Perguntas frequentes
+    faq_more: Ainda tem dúvidas?
+    faq_contact: Fale com o suporte
+    cta_h: Hora de largar a agenda de papel?
+    cta_p: Baixe o Client Book no seu iPhone e comece em um minuto.
+    icon_alt: Ícone do app Client Book
+  faq:
+    - q: Onde meus dados ficam guardados?
+      a: "Somente no seu iPhone. O Client Book não tem contas nem servidores que armazenem seus clientes ou horários. Nós não vemos seus dados — e ninguém mais vê."
+    - q: Preciso criar uma conta?
+      a: "Não. Baixe o app e comece a cadastrar clientes na hora. Sem cadastro, sem e-mail, sem senha."
+    - q: Posso importar meus clientes atuais?
+      a: "Sim. Adicione clientes direto dos contatos do iPhone ou importe um arquivo CSV de uma planilha ou de outro app."
+    - q: Como passo meus dados para um iPhone novo?
+      a: "Vá em Settings → Data & Backup → Export Backup e salve o arquivo. No iPhone novo, abra a mesma tela e toque em Restore from Backup. (O app está em inglês.)"
+    - q: Para quem é o Client Book?
+      a: "Para profissionais autônomos que marcam os próprios horários — cabeleireiras, barbeiros, manicures, lash designers, maquiadoras, esteticistas, tatuadores, massoterapeutas e outros."
+    - q: Existe versão para Android?
+      a: "Ainda não. O Client Book está disponível para iPhone."
+  support:
+    title: Suporte
+    description: "Receba ajuda com o Client Book, relate um erro ou sugira um recurso."
+    reply: Normalmente respondemos em 1–2 dias úteis. Pode escrever em português.
+    email: Escreva para
+    contact: Falar com o suporte
+    bug: Relatar um erro
+    feature: Sugerir um recurso
+    faq_h: Perguntas frequentes
+    q1: Onde meus dados ficam guardados?
+    a1: "Somente no seu aparelho. Não temos servidores que armazenem seus clientes ou horários. Veja a <a href=\"PRIVACY_URL\">Política de Privacidade</a>."
+    q2: Como passo meus clientes para um celular novo?
+    a2: "Vá em Settings → Data &amp; Backup → Export Backup e salve o arquivo. No celular novo, abra a mesma tela e toque em Restore from Backup."
+    q3: Como cancelo uma assinatura?
+    a3: "Abra Ajustes do iOS → seu nome → Assinaturas → Client Book."
+
+fr:
+  name: Français
+  short: FR
+  html: fr
+  locale: fr_FR
+  prefix: /fr
+  app_note: "L'app est en anglais pour l'instant. La page App Store est en français."
+  nav: { features: Fonctionnalités, guides: "Guides et modèles", support: Assistance, privacy: Politique de confidentialité, terms: Conditions d'utilisation, download: Télécharger, search: Rechercher sur le site, menu: Menu, language: Langue }
+  store: { button: Télécharger dans l'App Store, scan: "Ou scannez avec<br>l'appareil photo", soon: Bientôt sur l'App Store, qr_alt: "QR code : téléchargez Client Book sur l'App Store" }
+  footer: { tagline: Un carnet de rendez-vous et un fichier clients simples pour les indépendants., product: Produit, about: "À propos et tarifs", compare: Comparer les apps, iphone: Télécharger pour iPhone, help: Aide, faq: Questions fréquentes, contact: Contact, legal: Mentions, made_for: Conçue pour ceux qui travaillent avec des clients. }
+  home:
+    title: "Carnet de rendez-vous et fichier clients pour iPhone"
+    description: "Carnet de rendez-vous et fichier clients simple pour iPhone. Prenez des rendez-vous, gardez notes et photos de vos clients, suivez vos revenus. Sans compte."
+    h1_a: "Vos clients et votre agenda, dans"
+    h1_b: "une seule app simple."
+    lead: "Prenez des rendez-vous, gardez les notes et photos de vos clients et voyez ce que vous gagnez — tout dans votre poche. Sans compte, sans prise de tête."
+    hero_alt: "Écran des rendez-vous de Client Book : une journée avec horaires, prestations, montants et statut"
+    who_h2: "Conçue pour ceux qui travaillent avec des clients."
+    who_p: "Chaque fiche client garde ce dont votre métier a besoin — tout ce que vous notiez dans un agenda papier."
+    pro_hair: Coiffeuse
+    pro_barber: Barbier
+    pro_nail: Manucure
+    note_formula: "Formule : 7N + 8.1"
+    note_repeat: Toutes les 4 sem.
+    note_photos: 3 photos nail art
+    simpler_a: "Plus simple que votre"
+    simpler_b: "agenda papier."
+    simpler_p: "Prête en une minute. Sans formation, sans mode d'emploi."
+    s1_h: Ajoutez vos clients
+    s1_p: "Coordonnées, notes, étiquettes, historique des visites et photos légendées. Saisissez-les, importez-les depuis vos contacts ou depuis un fichier CSV."
+    s1_alt: "Fiche client dans Client Book : photo, étiquettes, chiffre d'affaires, prochain rendez-vous et coordonnées"
+    s2_h: Prenez des rendez-vous
+    s2_p: "Choisissez le client, la prestation et l'heure — c'est fait en quelques secondes. Vues jour, liste et mois, avec une alerte en cas de chevauchement."
+    s2_alt: "Écran de nouveau rendez-vous dans Client Book : client, prestation, date et heure, message de rappel"
+    s3_h: Voyez ce que vous gagnez
+    s3_p: "Chiffre d'affaires, dépenses et bénéfice se calculent tout seuls, avec un objectif mensuel pour garder le cap. Dans votre devise."
+    s3_alt: "Vue d'ensemble de Client Book : objectif mensuel, revenus, dépenses, bénéfice, rendez-vous et clients"
+    free_h: "Modèles et outils gratuits"
+    free_p: "Agenda à imprimer, fiches clients et calculateurs. Sans inscription, sans e-mail. (En anglais.)"
+    free_all: "Voir tous les modèles et guides →"
+    priv_eyebrow: Confidentialité dès la conception
+    priv_h: Vos données restent les vôtres.
+    priv_p: "Pas de compte, pas de dépendance au cloud. Votre fichier clients reste sur votre iPhone, et vous pouvez exporter une sauvegarde complète ou un CSV quand vous voulez. Personne ne peut garder vos clients en otage."
+    priv_link: "Lire notre politique de confidentialité →"
+    faq_h: Questions fréquentes
+    faq_more: Une autre question ?
+    faq_contact: Contactez-nous
+    cta_h: Et si vous laissiez tomber l'agenda papier ?
+    cta_p: Installez Client Book sur votre iPhone et lancez-vous en une minute.
+    icon_alt: Icône de l'app Client Book
+  faq:
+    - q: Où sont stockées mes données ?
+      a: "Uniquement sur votre iPhone. Client Book n'a ni compte ni serveur qui stocke vos clients ou vos rendez-vous. Nous ne voyons pas vos données — personne d'autre non plus."
+    - q: Dois-je créer un compte ?
+      a: "Non. Téléchargez l'app et ajoutez vos clients tout de suite. Pas d'inscription, pas d'e-mail, pas de mot de passe."
+    - q: Puis-je importer mes clients actuels ?
+      a: "Oui. Ajoutez des clients depuis les contacts de votre iPhone ou importez un fichier CSV issu d'un tableur ou d'une autre app."
+    - q: Comment transférer mes données sur un nouvel iPhone ?
+      a: "Allez dans Settings → Data & Backup → Export Backup et enregistrez le fichier. Sur le nouvel iPhone, ouvrez le même écran et touchez Restore from Backup. (L'app est en anglais.)"
+    - q: À qui s'adresse Client Book ?
+      a: "Aux indépendants qui gèrent leurs propres rendez-vous : coiffeuses, barbiers, prothésistes ongulaires, techniciennes cils, maquilleuses, esthéticiennes, tatoueurs, masseurs et autres freelances."
+    - q: Existe-t-il une version Android ?
+      a: "Pas encore. Client Book est disponible sur iPhone."
+  support:
+    title: Assistance
+    description: "Obtenez de l'aide pour Client Book, signalez un bug ou proposez une fonctionnalité."
+    reply: Nous répondons généralement sous 1 à 2 jours ouvrés. Vous pouvez nous écrire en français.
+    email: Écrivez-nous à
+    contact: Contacter l'assistance
+    bug: Signaler un bug
+    feature: Proposer une fonctionnalité
+    faq_h: Questions fréquentes
+    q1: Où sont stockées mes données ?
+    a1: "Uniquement sur votre appareil. Nous n'avons aucun serveur qui stocke vos clients ou vos rendez-vous. Voir la <a href=\"PRIVACY_URL\">politique de confidentialité</a>."
+    q2: Comment transférer mes clients sur un nouveau téléphone ?
+    a2: "Allez dans Settings → Data &amp; Backup → Export Backup et enregistrez le fichier. Sur le nouveau téléphone, ouvrez le même écran et touchez Restore from Backup."
+    q3: Comment résilier un abonnement ?
+    a3: "Ouvrez Réglages iOS → votre nom → Abonnements → Client Book."
+
+de:
+  name: Deutsch
+  short: DE
+  html: de
+  locale: de_DE
+  prefix: /de
+  app_note: "Die App ist vorerst auf Englisch. Die App-Store-Seite ist auf Deutsch."
+  nav: { features: Funktionen, guides: "Ratgeber & Vorlagen", support: Support, privacy: Datenschutz, terms: Nutzungsbedingungen, download: Laden, search: Website durchsuchen, menu: Menü, language: Sprache }
+  store: { button: Laden im App Store, scan: "Oder mit der iPhone-<br>Kamera scannen", soon: Bald im App Store, qr_alt: "QR-Code: Client Book im App Store laden" }
+  footer: { tagline: Ein einfacher Terminkalender und eine Kundenkartei für Selbstständige., product: Produkt, about: "Über die App & Preise", compare: Apps vergleichen, iphone: Für iPhone laden, help: Hilfe, faq: Häufige Fragen, contact: Kontakt, legal: Rechtliches, made_for: Gemacht für alle, die mit Kunden arbeiten. }
+  home:
+    title: "Terminkalender & Kundenkartei-App fürs iPhone"
+    description: "Einfacher Terminkalender und Kundenkartei fürs iPhone. Termine buchen, Notizen und Fotos zu Kunden speichern, Einnahmen im Blick behalten. Ohne Konto."
+    h1_a: "Deine Kunden und Termine, in"
+    h1_b: "einer einfachen App."
+    lead: "Termine buchen, Kundennotizen und Fotos speichern und sehen, was du verdienst — alles in deiner Tasche. Ohne Konto, ohne Schnickschnack."
+    hero_alt: "Terminübersicht in Client Book: ein Tag mit Uhrzeiten, Leistungen, Beträgen und Status"
+    who_h2: "Gemacht für alle, die mit Kunden arbeiten."
+    who_p: "Jede Kundenkarte speichert, was dein Handwerk braucht — alles, was du sonst ins Terminbuch kritzeln würdest."
+    pro_hair: Friseurin
+    pro_barber: Barbier
+    pro_nail: Nageldesignerin
+    note_formula: "Rezeptur: 7N + 8.1"
+    note_repeat: Alle 4 Wochen
+    note_photos: 3 Design-Fotos
+    simpler_a: "Einfacher als dein"
+    simpler_b: "Terminbuch aus Papier."
+    simpler_p: "In einer Minute eingerichtet. Ohne Schulung, ohne Handbuch."
+    s1_h: Kunden anlegen
+    s1_p: "Kontaktdaten, Notizen, Tags, Besuchsverlauf und Fotos mit Beschriftung. Eintippen, aus den iPhone-Kontakten übernehmen oder per CSV importieren."
+    s1_alt: "Kundenkarte in Client Book: Foto, Tags, Gesamtumsatz, nächster Termin und Kontaktdaten"
+    s2_h: Termine buchen
+    s2_p: "Kunde, Leistung und Uhrzeit wählen — in Sekunden erledigt. Tages-, Listen- und Monatsansicht, mit Warnung bei Doppelbuchungen."
+    s2_alt: "Neuer Termin in Client Book: Kunde, Leistung, Datum und Uhrzeit, Erinnerungsnachricht"
+    s3_h: Sehen, was du verdienst
+    s3_p: "Umsatz, Kosten und Gewinn werden automatisch berechnet, mit einem Monatsziel, das dich motiviert. In deiner Währung."
+    s3_alt: "Übersicht in Client Book: Monatsziel, Umsatz, Ausgaben, Gewinn, Termine und Kunden"
+    free_h: "Kostenlose Vorlagen & Tools"
+    free_p: "Terminbuch zum Ausdrucken, Kundenkarten und Rechner. Ohne Anmeldung, ohne E-Mail. (Auf Englisch.)"
+    free_all: "Alle Vorlagen & Ratgeber ansehen →"
+    priv_eyebrow: Datenschutz von Anfang an
+    priv_h: Deine Daten gehören dir.
+    priv_p: "Kein Konto, keine Cloud-Abhängigkeit. Deine Kundenliste liegt auf deinem iPhone, und du kannst jederzeit ein komplettes Backup oder eine CSV exportieren. Niemand kann deine Kunden festhalten."
+    priv_link: "Datenschutzerklärung lesen →"
+    faq_h: Häufige Fragen
+    faq_more: Noch eine Frage?
+    faq_contact: Schreib uns
+    cta_h: Bereit, das Papierbuch loszuwerden?
+    cta_p: Hol dir Client Book aufs iPhone und leg in einer Minute los.
+    icon_alt: App-Symbol von Client Book
+  faq:
+    - q: Wo werden meine Daten gespeichert?
+      a: "Nur auf deinem iPhone. Client Book hat keine Konten und keine Server, die deine Kunden oder Termine speichern. Wir sehen deine Daten nicht — und sonst auch niemand."
+    - q: Brauche ich ein Konto?
+      a: "Nein. App laden und sofort Kunden anlegen. Keine Anmeldung, keine E-Mail, kein Passwort."
+    - q: Kann ich meine bestehenden Kunden importieren?
+      a: "Ja. Übernimm Kunden direkt aus deinen iPhone-Kontakten oder importiere eine CSV-Datei aus einer Tabelle oder einer anderen App."
+    - q: Wie übertrage ich meine Daten auf ein neues iPhone?
+      a: "Öffne Settings → Data & Backup → Export Backup und speichere die Datei. Öffne auf dem neuen iPhone denselben Bildschirm und tippe auf Restore from Backup. (Die App ist auf Englisch.)"
+    - q: Für wen ist Client Book?
+      a: "Für Selbstständige, die ihre Termine selbst vergeben: Friseurinnen, Barbiere, Nageldesignerinnen, Lash- und Make-up-Artists, Kosmetikerinnen, Tätowierer, Masseure und andere Freelancer."
+    - q: Gibt es eine Android-Version?
+      a: "Noch nicht. Client Book gibt es fürs iPhone."
+  support:
+    title: Support
+    description: "Hilfe zu Client Book erhalten, einen Fehler melden oder eine Funktion vorschlagen."
+    reply: Wir antworten meist innerhalb von 1–2 Werktagen. Du kannst uns auf Deutsch schreiben.
+    email: Schreib uns an
+    contact: Support kontaktieren
+    bug: Fehler melden
+    feature: Funktion vorschlagen
+    faq_h: Häufige Fragen
+    q1: Wo werden meine Daten gespeichert?
+    a1: "Nur auf deinem Gerät. Wir haben keine Server, die deine Kunden oder Termine speichern. Siehe <a href=\"PRIVACY_URL\">Datenschutzerklärung</a>."
+    q2: Wie übertrage ich meine Kunden auf ein neues Handy?
+    a2: "Öffne Settings → Data &amp; Backup → Export Backup und speichere die Datei. Öffne auf dem neuen Handy denselben Bildschirm und tippe auf Restore from Backup."
+    q3: Wie kündige ich ein Abo?
+    a3: "Öffne iOS-Einstellungen → dein Name → Abonnements → Client Book."
