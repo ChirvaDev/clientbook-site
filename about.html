@@ -24,7 +24,7 @@ search_keywords: "about client book app facts features pricing price cost free p
         <tr><th scope="row">Made for</th><td>Self-employed and booth-renting service pros who manage their own book</td></tr>
         <tr><th scope="row">Platforms</th><td>{{ f.platforms }} ({{ f.min_ios }}). No Android or web version yet</td></tr>
         <tr><th scope="row">App language</th><td>{{ f.app_language }}</td></tr>
-        <tr><th scope="row">Price</th><td>{{ f.price_free }}. Premium: {{ f.premium_weekly }}, or {{ f.premium_lifetime }}</td></tr>
+        <tr><th scope="row">Price</th><td>{{ f.price_free }}. Premium: {{ f.premium_weekly }}, {{ f.premium_monthly }}, or {{ f.premium_lifetime }}</td></tr>
         <tr><th scope="row">Account</th><td>None. No sign-up, email or password</td></tr>
         <tr><th scope="row">Where data lives</th><td>On your device only. No servers store your clients or appointments</td></tr>
         <tr><th scope="row">Export &amp; backup</th><td>{{ f.free_data }}</td></tr>
@@ -46,12 +46,12 @@ search_keywords: "about client book app facts features pricing price cost free p
     </ul>
 
     <h2>What's free and what's Premium</h2>
-    {% include figure.html src="/assets/blog/about/free-premium" w=1280 h=946 alt="Client Book Free: clients, cards and photos, services, reminders and birthdays, message templates, day view, CSV export and backup, 10 appointments in total and 10 texts a month. Premium, $4.99 a week or $39.99 once: unlimited appointments and texts, month calendar, income and expenses, monthly goal and analytics" caption="Prices in US dollars; your local App Store price may differ." %}
+    {% include figure.html src="/assets/blog/about/free-premium" w=1280 h=946 alt="Client Book Free: clients, cards and photos, services, reminders and birthdays, message templates, day view, CSV export and backup, 10 appointments in total and 10 texts a month. Premium, $4.99 a week, $9.99 a month or $59.99 once: unlimited appointments and texts, month calendar, income and expenses, monthly goal and analytics" caption="Prices in US dollars; your local App Store price may differ." %}
     <table>
       <thead><tr><th>Free</th><th>Premium</th></tr></thead>
       <tbody>
         <tr><td>Clients, client cards and photos, services, reminders, message templates, day view, CSV export and full backup. {{ f.free_limits }}.</td><td>{{ f.premium_unlocks | capitalize }}.</td></tr>
-        <tr><td>No time limit</td><td>{{ f.premium_weekly }}, or {{ f.premium_lifetime }}. Billed through the App Store; cancel anytime in your Apple ID settings.</td></tr>
+        <tr><td>No time limit</td><td>{{ f.premium_weekly }}, {{ f.premium_monthly }}, or {{ f.premium_lifetime }}. Billed through the App Store; cancel anytime in your Apple ID settings.</td></tr>
       </tbody>
     </table>
 
@@ -104,10 +104,12 @@ search_keywords: "about client book app facts features pricing price cost free p
   "inLanguage": "en",
   "url": "{{ site.url }}/about",
   "downloadUrl": "https://apps.apple.com/app/id{{ site.app_store_id }}",
+  "sameAs": ["https://apps.apple.com/app/id{{ site.app_store_id }}"],
   "offers": [
     {"@type": "Offer", "name": "Free", "price": "0", "priceCurrency": "USD"},
     {"@type": "Offer", "name": "Premium weekly", "price": "4.99", "priceCurrency": "USD"},
-    {"@type": "Offer", "name": "Premium lifetime", "price": "39.99", "priceCurrency": "USD"}
+    {"@type": "Offer", "name": "Premium monthly", "price": "9.99", "priceCurrency": "USD"},
+    {"@type": "Offer", "name": "Premium lifetime", "price": "59.99", "priceCurrency": "USD"}
   ]
 }
 </script>

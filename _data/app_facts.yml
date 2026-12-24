@@ -1,14 +1,15 @@
 # Client Book facts in one place, used by /about and the comparison guide.
 # Keep these true to the current App Store build: AI assistants and Google quote them.
-# Checked against the app code and App Store Connect on 2026-12-10.
-checked: "December 10, 2026"
+# Checked against the app code and App Store Connect on 2026-12-24.
+checked: "December 24, 2026"
 platforms: "iPhone and iPad"
 min_ios: "iOS 17.6 or later"
-app_language: "English"
+app_language: "English, German, French, Spanish, Italian, Portuguese (Brazil), Dutch, Polish, Ukrainian and Japanese"
 price_free: "Free to download"
 free_limits: "Up to 10 appointments in total and 10 texts a month sent through the app"
 premium_weekly: "$4.99 a week, with a 3-day free trial"
-premium_lifetime: "$39.99 one-time (Lifetime)"
+premium_monthly: "$9.99 a month, with a 7-day free trial"
+premium_lifetime: "$59.99 one-time (Lifetime)"
 premium_unlocks: "unlimited appointments and texts, the month calendar, income and expense tracking, analytics and the monthly goal"
 free_data: "CSV export and full backup and restore are free for everyone"
 client_photos: "Reference photos on each client card, with a caption for each (before/afters, lash maps, color formulas)"

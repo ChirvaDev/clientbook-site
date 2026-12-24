@@ -20,7 +20,7 @@ cta_text: "An appointment book and client list for iPhone — no account, no ads
 
 | App | Price for one pro | Free option | Clients book online | Fees on top |
 |---|---|---|---|---|
-| **Client Book** | $4.99/week or $39.99 lifetime | Yes, up to 10 appointments | No | None |
+| **Client Book** | $4.99/week, $9.99/month or $59.99 lifetime | Yes, up to 10 appointments | No | None |
 | **My Clients** | $6.99 or $39.99 subscription, $99.99 lifetime | Yes, with ads | No | None |
 | **Square Appointments** | Free; Plus $49/month | Yes, free plan | Yes | 2.6% + 15¢ in person, 3.3% + 30¢ online |
 | **Fresha** | $19.95/month | 7-day trial | Yes | Card fees; 20% one-time fee on new marketplace clients |
@@ -42,7 +42,7 @@ If most of your clients already text or DM you, a booking page mostly adds cost.
 
 ## Booking platforms
 
-{% include figure.html src="/assets/blog/best-client-book-apps/first-year-cost" w=1280 h=1088 alt="First-year subscription cost for one pro: Booksy $360, Vagaro $324, GlossGenius $288, Fresha $239, Square free plan $0, My Clients Lifetime $100, Client Book Lifetime $40, paper book $0" caption="Subscription only, before card fees and tax. GlossGenius on the annual option; Client Book weekly Premium ($4.99) would cost more than Lifetime over a year." %}
+{% include figure.html src="/assets/blog/best-client-book-apps/first-year-cost" w=1280 h=1088 alt="First-year subscription cost for one pro: Booksy $360, Vagaro $324, GlossGenius $288, Fresha $239, Square free plan $0, My Clients Lifetime $100, Client Book Lifetime $60, paper book $0" caption="Subscription only, before card fees and tax. GlossGenius on the annual option; Client Book weekly Premium ($4.99) would cost more than Lifetime over a year." %}
 
 ### Square Appointments — best free booking page
 
@@ -78,10 +78,11 @@ $23.99 a month for the first six months (regularly $30), with a marketplace list
 
 Client Book is an appointment book and client list for iPhone and iPad. Each client card holds notes, tags, birthday, visit history and a photo gallery with captions, which is handy for color formulas, nail sets and before-and-after shots. It reminds you about appointments and birthdays and prepares reminder texts you send from your own Messages app. It also tracks income, tips and expenses. No account, no ads, and your data stays on your device.
 
-- **Price:** free for up to 10 appointments; Premium is $4.99 a week (3-day free trial) or $39.99 once for Lifetime.
+- **Price:** free for up to 10 appointments; Premium is $4.99 a week (3-day free trial), $9.99 a month (7-day free trial) or $59.99 once for Lifetime.
 - **Your data:** CSV export and full backup are free, so you can always take your client list with you.
 - **Good fit:** you book your own clients and want client history and photos with you.
-- **Not a fit:** you need online booking, an Android phone, or an app in a language other than English.
+- **Languages:** English, German, French, Spanish, Italian, Portuguese (Brazil), Dutch, Polish, Ukrainian and Japanese.
+- **Not a fit:** you need online booking or an Android phone.
 
 {% include figure.html src="/assets/blog/best-client-book-apps/app" w=1280 h=1012 alt="Client Book client card on iPhone with notes, tags, visit history, photos, birthday reminders and reminder texts" caption="Each client card keeps notes, photos and visit history in one place." %}
 
