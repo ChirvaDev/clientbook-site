@@ -83,8 +83,8 @@ Skip long explanations and apologies. A confident, friendly message reads as pro
 >
 > To keep offering the quality you know, with the products and training I believe in, I'm updating my prices from [date]. Here's what changes:
 >
-> - [Service]: [$old] → [$new]
-> - [Service]: [$old] → [$new]
+> - \[Service]: \[$old] → \[$new]
+> - \[Service]: \[$old] → \[$new]
 >
 > Any appointment you've already booked before [date] stays at the current price.
 >
